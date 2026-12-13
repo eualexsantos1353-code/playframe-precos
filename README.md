@@ -1,16 +1,20 @@
-# Playframe — preços públicos
+# Playframe — verificador e preços públicos
 
-Preços públicos de jogos de PS4 (licença primária, no Pix) conferidos
-automaticamente a cada 2 horas nas lojas NGCP Games, Fonte dos Games,
-DW Games e Rafa Gamer, para o aplicativo pessoal Playframe buscar.
+Verificador de preços do aplicativo pessoal Playframe, rodando no
+GitHub Actions a cada 2 horas, e os preços públicos que ele confere:
+jogos de PS4, licença primária, no Pix, nas lojas NGCP Games, Fonte
+dos Games, DW Games e Rafa Gamer.
 
-Aqui só há dados públicos das lojas (preços, cupons anunciados e
-histórico de conferências). Nenhum dado pessoal, nenhuma conta e
-nenhum código do aplicativo ficam neste repositório.
+Este repositório é público de propósito: minutos de Actions em repo
+público não contam no limite mensal da conta. Aqui só há o código do
+verificador (`server/` e `cloud/`) e dados públicos das lojas
+(preços, cupons anunciados e histórico de conferências em
+`state/playframe.db`). Nenhum dado pessoal, nenhuma conta e nenhum
+código do aplicativo ficam neste repositório.
 
-Arquivos: `catalog.json` (catálogo e ofertas), `alerts.json`
-(quedas de preço e promoções), `lowest.json` (menor preço já visto),
-`history.json` (histórico por jogo) e `status.json` (última
-conferência). Quando uma loja não responde à conferência, a oferta
-fica marcada como não conferida com a data do último preço bom —
-preço nunca é inventado.
+Arquivos que o app baixa: `catalog.json` (catálogo e ofertas),
+`alerts.json` (quedas de preço e promoções), `lowest.json` (menor
+preço já visto), `history.json` (histórico por jogo) e `status.json`
+(última conferência). Quando uma loja não responde à conferência, a
+oferta fica marcada como não conferida com a data do último preço
+bom — preço nunca é inventado.

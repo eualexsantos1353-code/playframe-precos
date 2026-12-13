@@ -1,0 +1,49 @@
+name: Verificador nuvem (preços a cada 2h)
+
+# Este workflow roda no repo PÚBLICO playframe-precos de propósito:
+# minutos de Actions em repo público não contam no limite mensal da
+# conta. Aqui só há código do verificador e preços públicos das lojas
+# — nenhum dado pessoal e nenhum código do aplicativo.
+
+on:
+  schedule:
+    - cron: "17 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: verificador-nuvem
+  cancel-in-progress: false
+
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # Estado (SQLite com histórico/alertas) mora em state/playframe.db
+      # neste mesmo repo: é só histórico de preços públicos.
+      # Push (Expo) só se o secret EXPO_PUSH_TOKEN existir neste repo;
+      # o valor nunca fica no código.
+      - name: Conferir preços nas 4 lojas
+        env:
+          EXPO_PUSH_TOKEN: ${{ secrets.EXPO_PUSH_TOKEN }}
+          PLAYFRAME_DB: state/playframe.db
+          PLAYFRAME_OUT: .
+        run: python3 cloud/check_cloud.py
+      - name: Publicar preços e estado atualizados
+        run: |
+          git config user.name "Playframe verificador"
+          git config user.email "actions@github.com"
+          git add catalog.json alerts.json lowest.json history.json status.json state/playframe.db
+          if git diff --cached --quiet; then
+            echo "Nada mudou nesta conferência."
+          else
+            git commit -qm "Preços conferidos em $(date -u '+%d/%m/%Y %H:%M UTC')"
+            git push
+          fi

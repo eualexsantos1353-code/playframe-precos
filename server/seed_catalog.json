@@ -1,0 +1,2387 @@
+{
+ "checked_at": "2026-12-13T08:23:00-03:00",
+ "coupons": [
+  {
+   "checked_at": "2026-12-13T00:38:00-03:00",
+   "code": "NATAL20",
+   "description": "Cupom anunciado em banner na página inicial (condições não conferidas).",
+   "store": "ngcp",
+   "store_name": "NGCP Games",
+   "valid_until": null
+  },
+  {
+   "checked_at": "2026-12-13T00:38:00-03:00",
+   "code": "NATALFDG5",
+   "description": "5% OFF em itens fora de promoção, não cumulativo.",
+   "store": "fonte",
+   "store_name": "Fonte dos Games",
+   "valid_until": "2026-12-31"
+  }
+ ],
+ "games": [
+  {
+   "cover_url": "https://cdn.shopify.com/s/files/1/0767/7358/9238/files/a0dc981ed1--1--iwlvoyxn9p.webp?v=1796564469",
+   "genre": "Ação",
+   "id": "gta-v",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T00:38:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 33.25
+     },
+     "rental": {
+      "days": 10,
+      "pix": 12.35
+     },
+     "secondary": {
+      "pix": 26.38
+     },
+     "status": "ok",
+     "store": "fonte",
+     "url": "https://fontedosgames.com.br/produto/gta-5-ps4-midia-digital/",
+     "primary_url": "https://fontedosgames.com.br/produto/gta-5-ps4-midia-digital/?attribute_pa_tipo=jogos-digitais-primaria-ps4",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:39:00-03:00",
+     "primary": {
+      "list": 109.99,
+      "pix": 47.49
+     },
+     "rental": {
+      "days": 11,
+      "pix": 12.34
+     },
+     "secondary": {
+      "pix": 23.74
+     },
+     "status": "ok",
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/gta-v-5-leg-portugues-ps4-e-ps5-midia-digital",
+     "primary_url": "https://www.rafagamer.com/products/gta-v-5-leg-portugues-ps4-e-ps5-midia-digital?variant=49091469672694",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:38:00-03:00",
+     "primary": {
+      "list": 199.9,
+      "pix": 49.41
+     },
+     "rental": null,
+     "secondary": {
+      "pix": 40.41
+     },
+     "status": "ok",
+     "store": "dw",
+     "url": "https://www.dwgames.com.br/gtavps4/p",
+     "primary_url": null,
+     "opens_on": "secondary"
+    },
+    {
+     "checked_at": "2026-12-13T00:38:00-03:00",
+     "primary": {
+      "list": 119.9,
+      "pix": 66.4
+     },
+     "rental": null,
+     "secondary": {
+      "pix": 47.4
+     },
+     "status": "ok",
+     "store": "ngcp",
+     "url": "https://ngcpgames.com.br/products/gta-5-grand-theft-auto-v-ps4-midia-digital-354712995",
+     "primary_url": "https://ngcpgames.com.br/products/gta-5-grand-theft-auto-v-ps4-midia-digital-354712995?variant=67779016917314",
+     "opens_on": "primary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "Grand Theft Auto V",
+   "coop": {
+    "local": false,
+    "online": true
+   },
+   "hltbHours": 32,
+   "metacritic": 97
+  },
+  {
+   "cover_url": "https://cdn.shopify.com/s/files/1/0767/7358/9238/files/red-dead-2-cmo8saezdx.webp?v=1794937322",
+   "genre": "Ação",
+   "id": "red-dead-redemption-2",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T00:38:00-03:00",
+     "primary": {
+      "list": 169.9,
+      "pix": 52.15
+     },
+     "rental": null,
+     "secondary": {
+      "pix": 37.9
+     },
+     "status": "ok",
+     "store": "ngcp",
+     "url": "https://ngcpgames.com.br/products/red-dead-redemption-2-ps4-midia-digital-354712970",
+     "primary_url": "https://ngcpgames.com.br/products/red-dead-redemption-2-ps4-midia-digital-354712970?variant=67779014754626",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:39:00-03:00",
+     "primary": {
+      "list": 89.99,
+      "pix": 75.99
+     },
+     "rental": {
+      "days": 11,
+      "pix": 9.49
+     },
+     "secondary": {
+      "pix": 56.99
+     },
+     "status": "ok",
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/red-dead-redemption-2-ps4-midia-digital",
+     "primary_url": "https://www.rafagamer.com/products/red-dead-redemption-2-ps4-midia-digital?variant=49091587506422",
+     "opens_on": "primary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "Red Dead Redemption 2",
+   "coop": {
+    "local": false,
+    "online": true
+   },
+   "hltbHours": 51,
+   "metacritic": 97
+  },
+  {
+   "cover_url": null,
+   "genre": "Esporte",
+   "id": "ea-sports-fc-26",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T00:38:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 71.25
+     },
+     "rental": {
+      "days": 10,
+      "pix": 23.75
+     },
+     "secondary": {
+      "pix": 52.25
+     },
+     "status": "ok",
+     "store": "fonte",
+     "url": "https://fontedosgames.com.br/produto/fc-26-ps4-psn-midia-digital/",
+     "primary_url": "https://fontedosgames.com.br/produto/fc-26-ps4-psn-midia-digital/?attribute_pa_tipo=jogos-digitais-primaria-ps4",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:38:00-03:00",
+     "primary": {
+      "list": 189.9,
+      "pix": 80.91
+     },
+     "rental": null,
+     "secondary": {
+      "pix": 53.91
+     },
+     "status": "ok",
+     "store": "dw",
+     "url": "https://www.dwgames.com.br/ea-sports-fc-26-ps4-fifa-26-edicao-standard-midia-digital/p",
+     "primary_url": null,
+     "opens_on": "secondary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "EA Sports FC 26",
+   "coop": {
+    "local": true,
+    "online": true
+   },
+   "hltbHours": null,
+   "metacritic": null
+  },
+  {
+   "cover_url": null,
+   "genre": "Cooperativo",
+   "id": "it-takes-two",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T00:35:00-03:00",
+     "primary": {
+      "list": 199.9,
+      "pix": 44.91
+     },
+     "rental": null,
+     "secondary": {
+      "pix": 35.91
+     },
+     "status": "ok",
+     "store": "dw",
+     "url": "https://www.dwgames.com.br/it-takes-two-ps4-edicao-padrao-midia-digital/p",
+     "primary_url": null,
+     "opens_on": "secondary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "It Takes Two",
+   "coop": {
+    "local": true,
+    "online": true
+   },
+   "hltbHours": 13,
+   "metacritic": 89
+  },
+  {
+   "cover_url": null,
+   "genre": "Ação",
+   "id": "god-of-war",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T00:38:00-03:00",
+     "primary": {
+      "list": 169.9,
+      "pix": 56.9
+     },
+     "rental": null,
+     "secondary": {
+      "pix": 37.9
+     },
+     "status": "ok",
+     "store": "ngcp",
+     "url": "https://ngcpgames.com.br/products/god-of-war-ps4-midia-digital-354713010",
+     "primary_url": "https://ngcpgames.com.br/products/god-of-war-ps4-midia-digital-354713010?variant=67779018522946",
+     "opens_on": "primary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "God of War",
+   "coop": null,
+   "hltbHours": 21,
+   "metacritic": 94
+  },
+  {
+   "cover_url": null,
+   "genre": "Ação",
+   "id": "spider-man-miles-morales",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T00:38:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 65.55
+     },
+     "rental": {
+      "days": 10,
+      "pix": 13.72
+     },
+     "secondary": {
+      "pix": 46.55
+     },
+     "status": "ok",
+     "store": "fonte",
+     "url": "https://fontedosgames.com.br/produto/marvels-spiderman-miles-morales-ps4-midia-digital/",
+     "primary_url": "https://fontedosgames.com.br/produto/marvels-spiderman-miles-morales-ps4-midia-digital/?attribute_pa_tipo=jogos-digitais-primaria-ps4",
+     "opens_on": "primary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "Marvel's Spider-Man: Miles Morales",
+   "coop": null,
+   "hltbHours": 7.5,
+   "metacritic": 84
+  },
+  {
+   "cover_url": "https://cdn.shopify.com/s/files/1/0767/7358/9238/files/867e80968f.jpg?v=1769443932",
+   "genre": "Ação",
+   "id": "spider-man-goty",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T00:39:00-03:00",
+     "primary": {
+      "list": 149.99,
+      "pix": 104.41
+     },
+     "rental": {
+      "days": 11,
+      "pix": 9.49
+     },
+     "secondary": {
+      "pix": 85.49
+     },
+     "status": "ok",
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/marvel-spider-man-year-ps4-e-ps5-midia-digital",
+     "primary_url": "https://www.rafagamer.com/products/marvel-spider-man-year-ps4-e-ps5-midia-digital?variant=49890231943414",
+     "opens_on": "primary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "Marvel's Spider-Man GOTY",
+   "coop": null,
+   "hltbHours": 18,
+   "metacritic": 87
+  },
+  {
+   "cover_url": null,
+   "genre": "Ação",
+   "id": "god-of-war-ragnarok",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": 169.9,
+      "pix": 75.9
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "ngcp",
+     "url": "https://ngcpgames.com.br/products/god-of-war-ragnarok-ps4-midia-digital-354713012",
+     "primary_url": "https://ngcpgames.com.br/products/god-of-war-ragnarok-ps4-midia-digital-354713012?variant=67779018686786",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 76.0
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "fonte",
+     "url": "https://fontedosgames.com.br/produto/god-of-war-ragnarok-ps4-midia-digital/",
+     "primary_url": "https://fontedosgames.com.br/produto/god-of-war-ragnarok-ps4-midia-digital/?attribute_pa_tipo=jogos-digitais-primaria-ps4",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": 199.99,
+      "pix": 76.94
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/god-of-war-ragnarok-ps4-midia-digital",
+     "primary_url": "https://www.rafagamer.com/products/god-of-war-ragnarok-ps4-midia-digital?variant=49659654504694",
+     "opens_on": "primary"
+    },
+    {
+     "store": "dw",
+     "url": "https://www.dwgames.com.br/god-of-war-ragnarok-ps4-edicao-padrao-midia-digital/p",
+     "status": "ok",
+     "checked_at": "2026-12-13T00:47:00-03:00",
+     "primary": {
+      "pix": 80.91,
+      "list": 249.9
+     },
+     "secondary": null,
+     "rental": null,
+     "primary_url": null,
+     "opens_on": "secondary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "God of War Ragnarök",
+   "coop": null,
+   "hltbHours": 27,
+   "metacritic": null
+  },
+  {
+   "cover_url": null,
+   "genre": "Ação",
+   "id": "the-last-of-us-part-ii",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": 139.9,
+      "pix": 66.4
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "ngcp",
+     "url": "https://ngcpgames.com.br/products/the-last-of-us-part-ii-ps4-midia-digital-354713025",
+     "primary_url": "https://ngcpgames.com.br/products/the-last-of-us-part-ii-ps4-midia-digital-354713025?variant=67779019669826",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 74.1
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "fonte",
+     "url": "https://fontedosgames.com.br/produto/the-last-of-us-part-ii-ps4/",
+     "primary_url": "https://fontedosgames.com.br/produto/the-last-of-us-part-ii-ps4/?attribute_pa_tipo=jogos-digitais-primaria-ps4",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": 199.99,
+      "pix": 75.99
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/the-last-of-us-part-ii-2-ps4-midia-digital",
+     "primary_url": "https://www.rafagamer.com/products/the-last-of-us-part-ii-2-ps4-midia-digital?variant=49133472284918",
+     "opens_on": "primary"
+    },
+    {
+     "store": "dw",
+     "url": "https://www.dwgames.com.br/the-last-of-us-part-ii-ps4-edicao-padrao-midia-digital/p",
+     "status": "ok",
+     "checked_at": "2026-12-13T00:47:00-03:00",
+     "primary": {
+      "pix": 89.91,
+      "list": 129.9
+     },
+     "secondary": null,
+     "rental": null,
+     "primary_url": null,
+     "opens_on": "secondary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "The Last of Us Part II",
+   "coop": null,
+   "hltbHours": 24,
+   "metacritic": 93
+  },
+  {
+   "cover_url": null,
+   "genre": "Ação",
+   "id": "the-last-of-us-remastered",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": 69.99,
+      "pix": 47.49
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/the-last-of-us-remastered-ps4-midia-digital",
+     "primary_url": "https://www.rafagamer.com/products/the-last-of-us-remastered-ps4-midia-digital?variant=50125099303158",
+     "opens_on": "primary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "The Last of Us Remastered",
+   "coop": null,
+   "hltbHours": 14.5,
+   "metacritic": 95
+  },
+  {
+   "cover_url": null,
+   "genre": "Ação",
+   "id": "ghost-of-tsushima",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 60.8
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "fonte",
+     "url": "https://fontedosgames.com.br/produto/ghost-of-tsushima-ps4-midia-digital/",
+     "primary_url": "https://fontedosgames.com.br/produto/ghost-of-tsushima-ps4-midia-digital/?attribute_pa_tipo=jogos-digitais-primaria-ps4",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": 99.99,
+      "pix": 85.49
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/ghost-of-tsushima-ps4-e-ps5-midia-digital",
+     "primary_url": "https://www.rafagamer.com/products/ghost-of-tsushima-ps4-e-ps5-midia-digital?variant=49660381888758",
+     "opens_on": "primary"
+    },
+    {
+     "store": "dw",
+     "url": "https://www.dwgames.com.br/ghost-of-tsushima-ps4-edicao-padrao-midia-digital/p",
+     "status": "ok",
+     "checked_at": "2026-12-13T00:47:00-03:00",
+     "primary": {
+      "pix": 179.91,
+      "list": 220.0
+     },
+     "secondary": null,
+     "rental": null,
+     "primary_url": null,
+     "opens_on": "secondary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "Ghost of Tsushima",
+   "coop": {
+    "local": false,
+    "online": true
+   },
+   "hltbHours": 25,
+   "metacritic": 83
+  },
+  {
+   "cover_url": null,
+   "genre": "Ação",
+   "id": "ghost-of-tsushima-dc",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": 159.9,
+      "pix": 75.9
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "ngcp",
+     "url": "https://ngcpgames.com.br/products/ghost-of-tsushima-versao-do-diretor-ps4-midia-digital-354713119",
+     "primary_url": "https://ngcpgames.com.br/products/ghost-of-tsushima-versao-do-diretor-ps4-midia-digital-354713119?variant=67779028844866",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": 199.99,
+      "pix": 75.99
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/ghost-of-tsushima-director-s-cut-ps4-midia-digital",
+     "primary_url": "https://www.rafagamer.com/products/ghost-of-tsushima-director-s-cut-ps4-midia-digital?variant=49091565781238",
+     "opens_on": "primary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "Ghost of Tsushima Director's Cut",
+   "coop": {
+    "local": false,
+    "online": true
+   },
+   "hltbHours": 25,
+   "metacritic": 84
+  },
+  {
+   "cover_url": null,
+   "genre": "RPG",
+   "id": "horizon-forbidden-west",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 65.55
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "fonte",
+     "url": "https://fontedosgames.com.br/produto/horizon-forbidden-west-ps4-midia-digital/",
+     "primary_url": "https://fontedosgames.com.br/produto/horizon-forbidden-west-ps4-midia-digital/?attribute_pa_tipo=jogos-digitais-primaria-ps4",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": 129.9,
+      "pix": 66.4
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "ngcp",
+     "url": "https://ngcpgames.com.br/products/horizon-forbidden-west-ps4-midia-digital-354712997",
+     "primary_url": "https://ngcpgames.com.br/products/horizon-forbidden-west-ps4-midia-digital-354712997?variant=67779017310530",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 113.99
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/horizon-forbidden-west-ps4-midia-digital",
+     "primary_url": "https://www.rafagamer.com/products/horizon-forbidden-west-ps4-midia-digital?variant=49091568402678",
+     "opens_on": "primary"
+    },
+    {
+     "store": "dw",
+     "url": "https://www.dwgames.com.br/horizon-forbidden-west-edicao-padrao-ps4-midia-digital/p",
+     "status": "ok",
+     "checked_at": "2026-12-13T00:47:00-03:00",
+     "primary": {
+      "pix": 44.91,
+      "list": 199.0
+     },
+     "secondary": null,
+     "rental": null,
+     "primary_url": null,
+     "opens_on": "secondary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "Horizon Forbidden West",
+   "coop": null,
+   "hltbHours": 29,
+   "metacritic": 83
+  },
+  {
+   "cover_url": null,
+   "genre": "Aventura",
+   "id": "uncharted-4",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": 119.9,
+      "pix": 66.4
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "ngcp",
+     "url": "https://ngcpgames.com.br/products/uncharted-4-a-thiefs-end-ps4-midia-digital-354713310",
+     "primary_url": "https://ngcpgames.com.br/products/uncharted-4-a-thiefs-end-ps4-midia-digital-354713310?variant=67779040805186",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 75.99
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "fonte",
+     "url": "https://fontedosgames.com.br/produto/uncharted-4-a-thiefs-end-ps4-midia-digital/",
+     "primary_url": "https://fontedosgames.com.br/produto/uncharted-4-a-thiefs-end-ps4-midia-digital/?attribute_pa_tipo=jogos-digitais-primaria-ps4",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 94.99
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/uncharted-4-a-thief-s-end-ps4-e-ps5-midia-digital",
+     "primary_url": "https://www.rafagamer.com/products/uncharted-4-a-thief-s-end-ps4-e-ps5-midia-digital?variant=50080741458166",
+     "opens_on": "primary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "Uncharted 4: A Thief's End",
+   "coop": {
+    "local": false,
+    "online": true
+   },
+   "hltbHours": 15,
+   "metacritic": 93
+  },
+  {
+   "cover_url": null,
+   "genre": "Aventura",
+   "id": "uncharted-pacote",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": 199.0,
+      "pix": 37.99
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/pacote-digital-com-uncharted-4-a-thiefs-end-e-uncharted-the-lost-legacy-ps4-e-ps5-midia-digital",
+     "primary_url": "https://www.rafagamer.com/products/pacote-digital-com-uncharted-4-a-thiefs-end-e-uncharted-the-lost-legacy-ps4-e-ps5-midia-digital?variant=51766213902582",
+     "opens_on": "primary"
+    },
+    {
+     "store": "dw",
+     "url": "https://www.dwgames.com.br/uncharted-4-the-lost-legacy-ps4-edicao-padrao-midia-digital/p",
+     "status": "ok",
+     "checked_at": "2026-12-13T00:47:00-03:00",
+     "primary": {
+      "pix": 135.0,
+      "list": null
+     },
+     "secondary": null,
+     "rental": null,
+     "primary_url": null,
+     "opens_on": "secondary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "Pacote Uncharted 4 + Lost Legacy",
+   "coop": {
+    "local": false,
+    "online": true
+   },
+   "hltbHours": 22,
+   "metacritic": null
+  },
+  {
+   "cover_url": null,
+   "genre": "RPG",
+   "id": "bloodborne",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": 174.5,
+      "pix": 47.4
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "ngcp",
+     "url": "https://ngcpgames.com.br/products/bloodborne-ps4-midia-digital-354713080",
+     "primary_url": "https://ngcpgames.com.br/products/bloodborne-ps4-midia-digital-354713080?variant=67779025076546",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 55.01
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "fonte",
+     "url": "https://fontedosgames.com.br/produto/bloodborne-playstation-4-midia-digital/",
+     "primary_url": "https://fontedosgames.com.br/produto/bloodborne-playstation-4-midia-digital/?attribute_pa_tipo=jogos-digitais-primaria-ps4",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 94.99
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/bloodborne-ps4-e-ps5-midia-digital",
+     "primary_url": "https://www.rafagamer.com/products/bloodborne-ps4-e-ps5-midia-digital?variant=51166430920950",
+     "opens_on": "primary"
+    },
+    {
+     "store": "dw",
+     "url": "https://www.dwgames.com.br/bloodborne-ps4-bb-edicao-padrao-midia-digital/p",
+     "status": "ok",
+     "checked_at": "2026-12-13T00:47:00-03:00",
+     "primary": {
+      "pix": 44.91,
+      "list": 89.9
+     },
+     "secondary": null,
+     "rental": null,
+     "primary_url": null,
+     "opens_on": "secondary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "Bloodborne",
+   "coop": {
+    "local": false,
+    "online": true
+   },
+   "hltbHours": 33,
+   "metacritic": 92
+  },
+  {
+   "cover_url": null,
+   "genre": "RPG",
+   "id": "elden-ring",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": 169.9,
+      "pix": 113.9
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "ngcp",
+     "url": "https://ngcpgames.com.br/products/elden-ring-ps4-midia-digital-354712996",
+     "primary_url": "https://ngcpgames.com.br/products/elden-ring-ps4-midia-digital-354712996?variant=67779017081154",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 123.49
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "fonte",
+     "url": "https://fontedosgames.com.br/produto/elden-ring-ps4-midia-digital/",
+     "primary_url": "https://fontedosgames.com.br/produto/elden-ring-ps4-midia-digital/?attribute_pa_tipo=jogos-digitais-primaria-ps4",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": 149.99,
+      "pix": 132.99
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/elden-ring-ps4-midia-digital",
+     "primary_url": "https://www.rafagamer.com/products/elden-ring-ps4-midia-digital?variant=49660317958390",
+     "opens_on": "primary"
+    },
+    {
+     "store": "dw",
+     "url": "https://www.dwgames.com.br/elden-ring-ps4-edicao-padrao-midia-digital/p",
+     "status": "ok",
+     "checked_at": "2026-12-13T00:47:00-03:00",
+     "primary": {
+      "pix": 134.91,
+      "list": 299.9
+     },
+     "secondary": null,
+     "rental": null,
+     "primary_url": null,
+     "opens_on": "secondary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "Elden Ring",
+   "coop": {
+    "local": false,
+    "online": true
+   },
+   "hltbHours": 60,
+   "metacritic": null
+  },
+  {
+   "cover_url": null,
+   "genre": "Ação",
+   "id": "sekiro",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": 159.9,
+      "pix": 75.9
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "ngcp",
+     "url": "https://ngcpgames.com.br/products/sekiro-shadows-die-twice-ps4-midia-digital-354713271",
+     "primary_url": "https://ngcpgames.com.br/products/sekiro-shadows-die-twice-ps4-midia-digital-354713271?variant=67779037856066",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 104.49
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "fonte",
+     "url": "https://fontedosgames.com.br/produto/sekiro-shadows-die-twice-playstation/",
+     "primary_url": "https://fontedosgames.com.br/produto/sekiro-shadows-die-twice-playstation/?attribute_pa_tipo=jogos-digitais-primaria-ps4",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 123.49
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/sekiro-shadows-die-twice-ps5-psn-midia-digital",
+     "primary_url": "https://www.rafagamer.com/products/sekiro-shadows-die-twice-ps5-psn-midia-digital?variant=51961278759158",
+     "opens_on": "primary"
+    },
+    {
+     "store": "dw",
+     "url": "https://www.dwgames.com.br/sekiro-ps4-edicao-padrao-midia-digital/p",
+     "status": "ok",
+     "checked_at": "2026-12-13T00:47:00-03:00",
+     "primary": {
+      "pix": 179.99,
+      "list": null
+     },
+     "secondary": null,
+     "rental": null,
+     "primary_url": null,
+     "opens_on": "secondary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "Sekiro: Shadows Die Twice",
+   "coop": null,
+   "hltbHours": 30,
+   "metacritic": 90
+  },
+  {
+   "cover_url": null,
+   "genre": "Ação",
+   "id": "sekiro-goty",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": 139.99,
+      "pix": 104.49
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/sekiro-shadows-die-twice-game-of-the-year-edition-ps4-e-ps5-midia-digital",
+     "primary_url": "https://www.rafagamer.com/products/sekiro-shadows-die-twice-game-of-the-year-edition-ps4-e-ps5-midia-digital?variant=50107435581686",
+     "opens_on": "primary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "Sekiro GOTY Edition",
+   "coop": null,
+   "hltbHours": 30.5,
+   "metacritic": 90
+  },
+  {
+   "cover_url": null,
+   "genre": "Terror",
+   "id": "resident-evil-4-remake",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": 124.9,
+      "pix": 47.4
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "ngcp",
+     "url": "https://ngcpgames.com.br/products/resident-evil-4-ps4-midia-digital-354713262",
+     "primary_url": "https://ngcpgames.com.br/products/resident-evil-4-ps4-midia-digital-354713262?variant=67779036938562",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 56.05
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "fonte",
+     "url": "https://fontedosgames.com.br/produto/re-4-remake-ps4/",
+     "primary_url": "https://fontedosgames.com.br/produto/re-4-remake-ps4/?attribute_pa_tipo=jogos-digitais-primaria-ps4",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 142.49
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/resident-evil-4-remake-ps4-midia-digital",
+     "primary_url": "https://www.rafagamer.com/products/resident-evil-4-remake-ps4-midia-digital?variant=49659654078710",
+     "opens_on": "primary"
+    },
+    {
+     "store": "dw",
+     "url": "https://www.dwgames.com.br/resident-evil-4-remake-ps4-edicao-padrao-midia-digital/p",
+     "status": "ok",
+     "checked_at": "2026-12-13T00:47:00-03:00",
+     "primary": {
+      "pix": 62.91,
+      "list": 199.9
+     },
+     "secondary": null,
+     "rental": null,
+     "primary_url": null,
+     "opens_on": "secondary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "Resident Evil 4 Remake",
+   "coop": null,
+   "hltbHours": 16,
+   "metacritic": null
+  },
+  {
+   "cover_url": null,
+   "genre": "Terror",
+   "id": "resident-evil-4-deluxe",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": 149.99,
+      "pix": 104.49
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/resident-evil-4-remake-2023-deluxe-edition-ps4-midia-digital",
+     "primary_url": "https://www.rafagamer.com/products/resident-evil-4-remake-2023-deluxe-edition-ps4-midia-digital?variant=50182745096438",
+     "opens_on": "primary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "Resident Evil 4 Remake Deluxe",
+   "coop": null,
+   "hltbHours": 16,
+   "metacritic": null
+  },
+  {
+   "cover_url": null,
+   "genre": "Terror",
+   "id": "resident-evil-village",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": 79.9,
+      "pix": 37.9
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "ngcp",
+     "url": "https://ngcpgames.com.br/products/resident-evil-village-ps4-midia-digital-354713069",
+     "primary_url": "https://ngcpgames.com.br/products/resident-evil-village-ps4-midia-digital-354713069?variant=67779023995202",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 42.75
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "fonte",
+     "url": "https://fontedosgames.com.br/produto/resident-evil-village-ps4/",
+     "primary_url": "https://fontedosgames.com.br/produto/resident-evil-village-ps4/?attribute_pa_tipo=jogos-digitais-primaria-ps4",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 142.49
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/resident-evil-village-8-ps4-midia-digital",
+     "primary_url": "https://www.rafagamer.com/products/resident-evil-village-8-ps4-midia-digital?variant=49091568107766",
+     "opens_on": "primary"
+    },
+    {
+     "store": "dw",
+     "url": "https://www.dwgames.com.br/resident-evil-village-ps4-edicao-padrao-midia-digital/p",
+     "status": "ok",
+     "checked_at": "2026-12-13T00:47:00-03:00",
+     "primary": {
+      "pix": 34.11,
+      "list": 114.9
+     },
+     "secondary": null,
+     "rental": null,
+     "primary_url": null,
+     "opens_on": "secondary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "Resident Evil Village",
+   "coop": null,
+   "hltbHours": 9.9,
+   "metacritic": 81
+  },
+  {
+   "cover_url": null,
+   "genre": "Terror",
+   "id": "resident-evil-village-gold",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 123.49
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/resident-evil-village-gold-edition-ps4-portugues-midia-digital",
+     "primary_url": "https://www.rafagamer.com/products/resident-evil-village-gold-edition-ps4-portugues-midia-digital?variant=49923235840246",
+     "opens_on": "primary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "Resident Evil Village Gold Edition",
+   "coop": null,
+   "hltbHours": 9.9,
+   "metacritic": 81
+  },
+  {
+   "cover_url": null,
+   "genre": "RPG",
+   "id": "cyberpunk-2077",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": 124.5,
+      "pix": 56.9
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "ngcp",
+     "url": "https://ngcpgames.com.br/products/cyberpunk-2077-ps4-midia-digital-354713113",
+     "primary_url": "https://ngcpgames.com.br/products/cyberpunk-2077-ps4-midia-digital-354713113?variant=67779028123970",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 56.99
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "fonte",
+     "url": "https://fontedosgames.com.br/produto/cyberpunk-2077-ps4-portugues-midia-digital/",
+     "primary_url": "https://fontedosgames.com.br/produto/cyberpunk-2077-ps4-portugues-midia-digital/?attribute_pa_tipo=jogos-digitais-primaria-ps4",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 104.49
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/cyberpunk-2077-ps4-midia-digital",
+     "primary_url": "https://www.rafagamer.com/products/cyberpunk-2077-ps4-midia-digital?variant=49923212247286",
+     "opens_on": "primary"
+    },
+    {
+     "store": "dw",
+     "url": "https://www.dwgames.com.br/cyberpunk-2077-ps4-edicao-padrao-midia-digital/p",
+     "status": "ok",
+     "checked_at": "2026-12-13T00:47:00-03:00",
+     "primary": {
+      "pix": 71.91,
+      "list": 299.9
+     },
+     "secondary": null,
+     "rental": null,
+     "primary_url": null,
+     "opens_on": "secondary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "Cyberpunk 2077",
+   "coop": null,
+   "hltbHours": 26.2,
+   "metacritic": 57
+  },
+  {
+   "cover_url": null,
+   "genre": "RPG",
+   "id": "the-witcher-3-complete",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 37.9
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "fonte",
+     "url": "https://fontedosgames.com.br/produto/the-witcher-3-wild-hunt-complete-edition-midia-digital-ps4/",
+     "primary_url": "https://fontedosgames.com.br/produto/the-witcher-3-wild-hunt-complete-edition-midia-digital-ps4/?attribute_pa_tipo=jogos-digitais-primaria-ps4",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": 99.9,
+      "pix": 52.15
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "ngcp",
+     "url": "https://ngcpgames.com.br/products/the-witcher-3-wild-hunt-complete-edition-ps4-midia-digital-354713298",
+     "primary_url": "https://ngcpgames.com.br/products/the-witcher-3-wild-hunt-complete-edition-ps4-midia-digital-354713298?variant=67779039822146",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 66.49
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/the-witcher-3-wild-hunt-complete-edition-ps4-e-ps5-midia-digital",
+     "primary_url": "https://www.rafagamer.com/products/the-witcher-3-wild-hunt-complete-edition-ps4-e-ps5-midia-digital?variant=49861576130806",
+     "opens_on": "primary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "The Witcher 3 Complete Edition",
+   "coop": null,
+   "hltbHours": 57,
+   "metacritic": 92
+  },
+  {
+   "cover_url": null,
+   "genre": "RPG",
+   "id": "hogwarts-legacy",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": 119.99,
+      "pix": 28.49
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/hogwarts-legacy-ps4-midia-digital",
+     "primary_url": "https://www.rafagamer.com/products/hogwarts-legacy-ps4-midia-digital?variant=49157560074486",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": 149.9,
+      "pix": 47.4
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "ngcp",
+     "url": "https://ngcpgames.com.br/products/hogwarts-legacy-ps4-midia-digital-356755729",
+     "primary_url": "https://ngcpgames.com.br/products/hogwarts-legacy-ps4-midia-digital-356755729?variant=67779109454146",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 66.49
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "fonte",
+     "url": "https://fontedosgames.com.br/produto/hogwarts-legacy-ps4/",
+     "primary_url": "https://fontedosgames.com.br/produto/hogwarts-legacy-ps4/?attribute_pa_tipo=jogos-digitais-primaria-ps4",
+     "opens_on": "primary"
+    },
+    {
+     "store": "dw",
+     "url": "https://www.dwgames.com.br/hogwarts-legacy-ps4-edicao-padrao-midia-digital/p",
+     "status": "ok",
+     "checked_at": "2026-12-13T00:47:00-03:00",
+     "primary": {
+      "pix": 33.21,
+      "list": 299.0
+     },
+     "secondary": null,
+     "rental": null,
+     "primary_url": null,
+     "opens_on": "secondary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "Hogwarts Legacy",
+   "coop": null,
+   "hltbHours": 26.7,
+   "metacritic": null
+  },
+  {
+   "cover_url": null,
+   "genre": "Luta",
+   "id": "mortal-kombat-11-ultimate",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 42.75
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "fonte",
+     "url": "https://fontedosgames.com.br/produto/mortal-kombat-11-ultimate-ps4/",
+     "primary_url": "https://fontedosgames.com.br/produto/mortal-kombat-11-ultimate-ps4/?attribute_pa_tipo=jogos-digitais-primaria-ps4",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": 99.9,
+      "pix": 47.4
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "ngcp",
+     "url": "https://ngcpgames.com.br/products/mortal-kombat-11-ultimate-edition-ps4-midia-digital-354713088",
+     "primary_url": "https://ngcpgames.com.br/products/mortal-kombat-11-ultimate-edition-ps4-midia-digital-354713088?variant=67779025699138",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 132.99
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/mortal-kombat-11-ultimate-bundle-jogo-dlcs-ps4-portugues-psn-midia-digital",
+     "primary_url": "https://www.rafagamer.com/products/mortal-kombat-11-ultimate-bundle-jogo-dlcs-ps4-portugues-psn-midia-digital?variant=49091581346038",
+     "opens_on": "primary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "Mortal Kombat 11 Ultimate",
+   "coop": {
+    "local": false,
+    "online": true
+   },
+   "hltbHours": 8.5,
+   "metacritic": 90
+  },
+  {
+   "cover_url": null,
+   "genre": "Ação",
+   "id": "assassins-creed-mirage",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": 154.9,
+      "pix": 56.9
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "ngcp",
+     "url": "https://ngcpgames.com.br/products/assassins-creed-mirage-ps4-midia-digital-354712953",
+     "primary_url": "https://ngcpgames.com.br/products/assassins-creed-mirage-ps4-midia-digital-354712953?variant=67779012952386",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": 149.99,
+      "pix": 75.99
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/assassins-creed-mirage-ps4-midia-digital",
+     "primary_url": "https://www.rafagamer.com/products/assassins-creed-mirage-ps4-midia-digital?variant=49091565945078",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T00:45:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 90.24
+     },
+     "rental": null,
+     "secondary": null,
+     "status": "ok",
+     "store": "fonte",
+     "url": "https://fontedosgames.com.br/produto/assassins-creed-mirage-ps4/",
+     "primary_url": "https://fontedosgames.com.br/produto/assassins-creed-mirage-ps4/?attribute_pa_tipo=jogos-digitais-primaria-ps4",
+     "opens_on": "primary"
+    },
+    {
+     "store": "dw",
+     "url": "https://www.dwgames.com.br/assassins-creed-mirage-ps4-edicao-padrao-midia-digital/p",
+     "status": "ok",
+     "checked_at": "2026-12-13T00:47:00-03:00",
+     "primary": {
+      "pix": 62.91,
+      "list": 189.9
+     },
+     "secondary": null,
+     "rental": null,
+     "primary_url": null,
+     "opens_on": "secondary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "Assassin's Creed Mirage",
+   "coop": null,
+   "hltbHours": 16,
+   "metacritic": null
+  },
+  {
+   "id": "the-witcher-3-padrao",
+   "title": "The Witcher 3 Edição Padrão",
+   "platform": "PS4",
+   "genre": "RPG",
+   "cover_url": null,
+   "offers": [
+    {
+     "store": "dw",
+     "url": "https://www.dwgames.com.br/the-witcher-3-ps4-edicao-padrao-midia-digital/p",
+     "status": "ok",
+     "checked_at": "2026-12-13T00:47:00-03:00",
+     "primary": {
+      "pix": 44.91,
+      "list": 149.9
+     },
+     "secondary": null,
+     "rental": null,
+     "primary_url": null,
+     "opens_on": "secondary"
+    }
+   ],
+   "coop": null,
+   "hltbHours": 51.5,
+   "metacritic": 92
+  },
+  {
+   "id": "mortal-kombat-11-padrao",
+   "title": "Mortal Kombat 11 Edição Padrão",
+   "platform": "PS4",
+   "genre": "Luta",
+   "cover_url": null,
+   "offers": [
+    {
+     "store": "dw",
+     "url": "https://www.dwgames.com.br/mortal-kombat-11-ps4-edicao-padrao-midia-digital/p",
+     "status": "ok",
+     "checked_at": "2026-12-13T00:47:00-03:00",
+     "primary": {
+      "pix": 83.35,
+      "list": 199.9
+     },
+     "secondary": null,
+     "rental": null,
+     "primary_url": null,
+     "opens_on": "secondary"
+    }
+   ],
+   "coop": {
+    "local": false,
+    "online": true
+   },
+   "hltbHours": 6.5,
+   "metacritic": 82
+  },
+  {
+   "cover_url": "https://cdn.shopify.com/s/files/1/1041/4909/0626/files/detroit-mm7bppxje9.png?v=1792203975",
+   "genre": "Aventura",
+   "id": "detroit-become-human",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T08:18:00-03:00",
+     "primary": {
+      "list": 49.9,
+      "pix": 26.91
+     },
+     "rental": null,
+     "secondary": {
+      "pix": 22.41
+     },
+     "status": "ok",
+     "store": "dw",
+     "url": "https://www.dwgames.com.br/detroit-become-human-edicao-padrao-ps4-midia-digital/p",
+     "primary_url": null,
+     "opens_on": "secondary"
+    },
+    {
+     "checked_at": "2026-12-13T08:18:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 33.25
+     },
+     "rental": {
+      "days": 10,
+      "pix": 9.41
+     },
+     "secondary": {
+      "pix": 16.15
+     },
+     "status": "ok",
+     "store": "fonte",
+     "url": "https://fontedosgames.com.br/produto/detroit-become-human-portugues-ps4-midia-digital/",
+     "primary_url": "https://fontedosgames.com.br/produto/detroit-become-human-portugues-ps4-midia-digital/?attribute_pa_tipo=jogos-digitais-primaria-ps4",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T08:18:00-03:00",
+     "primary": {
+      "list": 59.99,
+      "pix": 47.49
+     },
+     "rental": {
+      "days": 11,
+      "pix": 18.99
+     },
+     "secondary": {
+      "pix": 37.99
+     },
+     "status": "ok",
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/detroit-become-human-portugues-ps4-e-ps5-midia-digital",
+     "primary_url": "https://www.rafagamer.com/products/detroit-become-human-portugues-ps4-e-ps5-midia-digital?variant=49924761059574",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T08:18:00-03:00",
+     "primary": {
+      "list": 71.5,
+      "pix": 56.9
+     },
+     "rental": null,
+     "secondary": {
+      "pix": 33.15
+     },
+     "status": "ok",
+     "store": "ngcp",
+     "url": "https://ngcpgames.com.br/products/detroit-become-human-ps4-midia-digital-354713142",
+     "primary_url": "https://ngcpgames.com.br/products/detroit-become-human-ps4-midia-digital-354713142?variant=67779031335234",
+     "opens_on": "primary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "Detroit: Become Human",
+   "coop": null,
+   "hltbHours": 12,
+   "metacritic": 78
+  },
+  {
+   "cover_url": "https://cdn.shopify.com/s/files/1/1041/4909/0626/files/fc6-ps4-0urh3bjoi7.png?v=1792203919",
+   "genre": "Ação",
+   "id": "far-cry-6",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T08:23:00-03:00",
+     "primary": {
+      "list": 279.0,
+      "pix": 38.7
+     },
+     "rental": null,
+     "secondary": {
+      "pix": 31.5
+     },
+     "status": "ok",
+     "store": "dw",
+     "url": "https://www.dwgames.com.br/far-cry-6-ps4-edicao-padrao-midia-digital/p",
+     "primary_url": null,
+     "opens_on": "secondary"
+    },
+    {
+     "checked_at": "2026-12-13T08:23:00-03:00",
+     "primary": {
+      "list": 99.9,
+      "pix": 47.4
+     },
+     "rental": null,
+     "secondary": {
+      "pix": 37.9
+     },
+     "status": "ok",
+     "store": "ngcp",
+     "url": "https://ngcpgames.com.br/products/far-cry-6-ps4-midia-digital-354713085",
+     "primary_url": "https://ngcpgames.com.br/products/far-cry-6-ps4-midia-digital-354713085?variant=67779025404226",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T08:23:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 56.05
+     },
+     "rental": {
+      "days": 10,
+      "pix": 15.2
+     },
+     "secondary": {
+      "pix": 36.1
+     },
+     "status": "ok",
+     "store": "fonte",
+     "url": "https://fontedosgames.com.br/produto/far-cry-6-ps4/",
+     "primary_url": "https://fontedosgames.com.br/produto/far-cry-6-ps4/?attribute_pa_tipo=jogos-digitais-primaria-ps4",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T08:23:00-03:00",
+     "primary": {
+      "list": 99.99,
+      "pix": 62.33
+     },
+     "rental": {
+      "days": 11,
+      "pix": 18.99
+     },
+     "secondary": {
+      "pix": 49.85
+     },
+     "status": "ok",
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/far-cry-6-ps4-e-ps5-midia-digital",
+     "primary_url": "https://www.rafagamer.com/products/far-cry-6-ps4-e-ps5-midia-digital?variant=49091561128182",
+     "opens_on": "primary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "Far Cry 6",
+   "coop": {
+    "local": false,
+    "online": true
+   },
+   "hltbHours": 25.2,
+   "metacritic": null
+  },
+  {
+   "cover_url": "https://cdn.shopify.com/s/files/1/1041/4909/0626/files/far-5-ps4-0xvkn8mhs1.png?v=1792205066",
+   "genre": "Ação",
+   "id": "far-cry-5",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T08:23:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 25.65
+     },
+     "rental": {
+      "days": 10,
+      "pix": 8.55
+     },
+     "secondary": {
+      "pix": 17.1
+     },
+     "status": "ok",
+     "store": "fonte",
+     "url": "https://fontedosgames.com.br/produto/far-cry-5-ps4-midia-digital/",
+     "primary_url": "https://fontedosgames.com.br/produto/far-cry-5-ps4-midia-digital/?attribute_pa_tipo=jogos-digitais-primaria-ps4",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T08:23:00-03:00",
+     "primary": {
+      "list": 89.9,
+      "pix": 31.41
+     },
+     "rental": null,
+     "secondary": {
+      "pix": 26.91
+     },
+     "status": "ok",
+     "store": "dw",
+     "url": "https://www.dwgames.com.br/far-cry-5-ps4-farcry-edicao-padrao-midia-digital/p",
+     "primary_url": null,
+     "opens_on": "secondary"
+    },
+    {
+     "checked_at": "2026-12-13T08:23:00-03:00",
+     "primary": {
+      "list": 99.9,
+      "pix": 37.9
+     },
+     "rental": null,
+     "secondary": {
+      "pix": 28.4
+     },
+     "status": "ok",
+     "store": "ngcp",
+     "url": "https://ngcpgames.com.br/products/far-cry-5-ps4-midia-digital-399677705",
+     "primary_url": "https://ngcpgames.com.br/products/far-cry-5-ps4-midia-digital-399677705?variant=67779163193666",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T08:23:00-03:00",
+     "primary": {
+      "list": 89.99,
+      "pix": 37.99
+     },
+     "rental": {
+      "days": 11,
+      "pix": 18.99
+     },
+     "secondary": {
+      "pix": 28.49
+     },
+     "status": "ok",
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/far-cry-5-ps4-e-ps5-midia-digital",
+     "primary_url": "https://www.rafagamer.com/products/far-cry-5-ps4-e-ps5-midia-digital?variant=49091573055734",
+     "opens_on": "primary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "Far Cry 5",
+   "coop": {
+    "local": false,
+    "online": true
+   },
+   "hltbHours": 18.5,
+   "metacritic": 81
+  },
+  {
+   "cover_url": "https://cdn.shopify.com/s/files/1/1041/4909/0626/files/far-new-ps4-uguhjceri9.png?v=1792205064",
+   "genre": "Ação",
+   "id": "far-cry-new-dawn",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T08:23:00-03:00",
+     "primary": {
+      "list": 79.9,
+      "pix": 42.65
+     },
+     "rental": null,
+     "secondary": {
+      "pix": 33.15
+     },
+     "status": "ok",
+     "store": "ngcp",
+     "url": "https://ngcpgames.com.br/products/far-cry-new-dawn-ps4-midia-digital-399677691",
+     "primary_url": "https://ngcpgames.com.br/products/far-cry-new-dawn-ps4-midia-digital-399677691?variant=67779162931522",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T08:23:00-03:00",
+     "primary": {
+      "list": 45.99,
+      "pix": 43.69
+     },
+     "rental": {
+      "days": 11,
+      "pix": 18.99
+     },
+     "secondary": {
+      "pix": 28.49
+     },
+     "status": "ok",
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/far-cry-new-dawn-ps4-e-ps5-midia-digital",
+     "primary_url": "https://www.rafagamer.com/products/far-cry-new-dawn-ps4-e-ps5-midia-digital?variant=49091573481718",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T08:23:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 61.75
+     },
+     "rental": {
+      "days": 10,
+      "pix": 9.49
+     },
+     "secondary": {
+      "pix": 35.15
+     },
+     "status": "ok",
+     "store": "fonte",
+     "url": "https://fontedosgames.com.br/produto/far-cry-new-dawn-ps4-midia-digital/",
+     "primary_url": "https://fontedosgames.com.br/produto/far-cry-new-dawn-ps4-midia-digital/?attribute_pa_tipo=jogos-digitais-primaria-ps4",
+     "opens_on": "primary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "Far Cry New Dawn",
+   "coop": {
+    "local": false,
+    "online": true
+   },
+   "hltbHours": 11.5,
+   "metacritic": 71
+  },
+  {
+   "cover_url": "https://cdn.shopify.com/s/files/1/1041/4909/0626/files/primal-9u98tpdozf.png?v=1792204685",
+   "genre": "Ação",
+   "id": "far-cry-primal",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T08:23:00-03:00",
+     "primary": {
+      "list": 89.9,
+      "pix": 26.91
+     },
+     "rental": null,
+     "secondary": {
+      "pix": 25.11
+     },
+     "status": "ok",
+     "store": "dw",
+     "url": "https://www.dwgames.com.br/far-cry-primal-ps4-farcry-edicao-padrao-midia-digital/p",
+     "primary_url": null,
+     "opens_on": "secondary"
+    },
+    {
+     "checked_at": "2026-12-13T08:23:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 30.4
+     },
+     "rental": {
+      "days": 10,
+      "pix": 7.6
+     },
+     "secondary": {
+      "pix": 25.65
+     },
+     "status": "ok",
+     "store": "fonte",
+     "url": "https://fontedosgames.com.br/produto/far-cry-primal-ps4-midia-digital/",
+     "primary_url": "https://fontedosgames.com.br/produto/far-cry-primal-ps4-midia-digital/?attribute_pa_tipo=jogos-digitais-primaria-ps4",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T08:23:00-03:00",
+     "primary": {
+      "list": 99.9,
+      "pix": 37.9
+     },
+     "rental": null,
+     "secondary": {
+      "pix": 28.4
+     },
+     "status": "ok",
+     "store": "ngcp",
+     "url": "https://ngcpgames.com.br/products/far-cry-primal-ps4-midia-digital-356063486",
+     "primary_url": "https://ngcpgames.com.br/products/far-cry-primal-ps4-midia-digital-356063486?variant=67779108438338",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T08:23:00-03:00",
+     "primary": {
+      "list": 59.99,
+      "pix": 37.99
+     },
+     "rental": {
+      "days": 11,
+      "pix": 14.24
+     },
+     "secondary": {
+      "pix": 28.49
+     },
+     "status": "ok",
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/far-cry-primal-ps4-e-ps5-midia-digital",
+     "primary_url": "https://www.rafagamer.com/products/far-cry-primal-ps4-e-ps5-midia-digital?variant=49091580100854",
+     "opens_on": "primary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "Far Cry Primal",
+   "coop": null,
+   "hltbHours": 15,
+   "metacritic": 76
+  },
+  {
+   "cover_url": "https://cdn.shopify.com/s/files/1/1041/4909/0626/files/far-4-ps4-fxatqqvhku.png?v=1792205062",
+   "genre": "Ação",
+   "id": "far-cry-4",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T08:23:00-03:00",
+     "primary": {
+      "list": 49.99,
+      "pix": 9.49
+     },
+     "rental": {
+      "days": 11,
+      "pix": 4.74
+     },
+     "secondary": {
+      "pix": 4.74
+     },
+     "status": "ok",
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/far-cry-4-ps4-e-ps5-psn-midia-digital",
+     "primary_url": "https://www.rafagamer.com/products/far-cry-4-ps4-e-ps5-psn-midia-digital?variant=49821405151478",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T08:23:00-03:00",
+     "primary": {
+      "list": 89.9,
+      "pix": 26.91
+     },
+     "rental": null,
+     "secondary": {
+      "pix": 22.41
+     },
+     "status": "ok",
+     "store": "dw",
+     "url": "https://www.dwgames.com.br/far-cry-4-ps4-farcray-edicao-padrao-midia-digital/p",
+     "primary_url": null,
+     "opens_on": "secondary"
+    },
+    {
+     "checked_at": "2026-12-13T08:23:00-03:00",
+     "primary": {
+      "list": 99.9,
+      "pix": 28.4
+     },
+     "rental": null,
+     "secondary": {
+      "pix": 18.9
+     },
+     "status": "ok",
+     "store": "ngcp",
+     "url": "https://ngcpgames.com.br/products/far-cry-4-ps4-midia-digital-399677673",
+     "primary_url": "https://ngcpgames.com.br/products/far-cry-4-ps4-midia-digital-399677673?variant=67779162734914",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T08:23:00-03:00",
+     "primary": {
+      "list": null,
+      "pix": 35.15
+     },
+     "rental": {
+      "days": 10,
+      "pix": 11.4
+     },
+     "secondary": {
+      "pix": 22.8
+     },
+     "status": "ok",
+     "store": "fonte",
+     "url": "https://fontedosgames.com.br/produto/far-cry-4-ps4-midia-digital-2/",
+     "primary_url": "https://fontedosgames.com.br/produto/far-cry-4-ps4-midia-digital-2/?attribute_pa_tipo=jogos-digitais-primaria-ps4",
+     "opens_on": "primary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "Far Cry 4",
+   "coop": {
+    "local": false,
+    "online": true
+   },
+   "hltbHours": 17.8,
+   "metacritic": 85
+  },
+  {
+   "cover_url": "https://cdn.shopify.com/s/files/1/1041/4909/0626/files/days-ps4-c21wlietp4.png?v=1792203936",
+   "genre": "Ação",
+   "id": "days-gone",
+   "offers": [
+    {
+     "checked_at": "2026-12-13T08:23:00-03:00",
+     "primary": {
+      "list": 99.99,
+      "pix": 47.49
+     },
+     "rental": {
+      "days": 11,
+      "pix": 18.99
+     },
+     "secondary": {
+      "pix": 23.74
+     },
+     "status": "ok",
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/days-gone-ps4-midia-digital",
+     "primary_url": "https://www.rafagamer.com/products/days-gone-ps4-midia-digital?variant=49659654832374",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T08:23:00-03:00",
+     "primary": {
+      "list": 99.99,
+      "pix": 66.49
+     },
+     "rental": {
+      "days": 10,
+      "pix": 14.25
+     },
+     "secondary": {
+      "pix": 40.85
+     },
+     "status": "ok",
+     "store": "fonte",
+     "url": "https://fontedosgames.com.br/produto/days-gone-ps4-midia-digital/",
+     "primary_url": "https://fontedosgames.com.br/produto/days-gone-ps4-midia-digital/?attribute_pa_tipo=jogos-digitais-primaria-ps4",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T08:23:00-03:00",
+     "primary": {
+      "list": 139.9,
+      "pix": 75.9
+     },
+     "rental": null,
+     "secondary": {
+      "pix": 56.9
+     },
+     "status": "ok",
+     "store": "ngcp",
+     "url": "https://ngcpgames.com.br/products/days-gone-ps4-midia-digital-354713102",
+     "primary_url": "https://ngcpgames.com.br/products/days-gone-ps4-midia-digital-354713102?variant=67779027272002",
+     "opens_on": "primary"
+    },
+    {
+     "checked_at": "2026-12-13T08:23:00-03:00",
+     "primary": {
+      "list": 199.0,
+      "pix": 98.91
+     },
+     "rental": null,
+     "secondary": {
+      "pix": 80.91
+     },
+     "status": "ok",
+     "store": "dw",
+     "url": "https://www.dwgames.com.br/days-gone-ps4-edicao-padrao-midia-digital/p",
+     "primary_url": null,
+     "opens_on": "secondary"
+    }
+   ],
+   "platform": "PS4",
+   "title": "Days Gone",
+   "coop": null,
+   "hltbHours": 36.6,
+   "metacritic": 71
+  },
+  {
+   "id": "dlc-shadow-of-the-erdtree",
+   "title": "Elden Ring — DLC Shadow of the Erdtree",
+   "platform": "PS4",
+   "genre": "DLC",
+   "cover_url": null,
+   "kind": "dlc",
+   "baseGameId": "elden-ring",
+   "baseTitle": "Elden Ring",
+   "offers": [
+    {
+     "store": "ngcp",
+     "url": "https://ngcpgames.com.br/products/dlc-shadow-of-the-erdtree-ps4-midia-digital-354715411",
+     "checked_at": "2026-12-13T09:35:00-03:00",
+     "status": "ok",
+     "primary": {
+      "pix": 104.4,
+      "list": 139.9
+     },
+     "secondary": {
+      "pix": 56.9
+     },
+     "rental": null,
+     "primary_url": "https://ngcpgames.com.br/products/dlc-shadow-of-the-erdtree-ps4-midia-digital-354715411?variant=67779073212738",
+     "opens_on": "primary"
+    }
+   ]
+  },
+  {
+   "id": "dlc-diablo-iv-lord-of-hatred",
+   "title": "Diablo IV — DLC Lord of Hatred",
+   "platform": "PS4",
+   "genre": "DLC",
+   "cover_url": null,
+   "kind": "dlc",
+   "baseGameId": "diablo-iv",
+   "baseTitle": "Diablo IV",
+   "offers": [
+    {
+     "store": "ngcp",
+     "url": "https://ngcpgames.com.br/products/dlc-diablo-iv-lord-of-hatred-ps4-midia-digital-400879744",
+     "checked_at": "2026-12-13T09:35:00-03:00",
+     "status": "ok",
+     "primary": {
+      "pix": 75.9,
+      "list": 99.9
+     },
+     "secondary": {
+      "pix": 56.9
+     },
+     "rental": null,
+     "primary_url": "https://ngcpgames.com.br/products/dlc-diablo-iv-lord-of-hatred-ps4-midia-digital-400879744?variant=67779201270082",
+     "opens_on": "primary"
+    }
+   ]
+  },
+  {
+   "id": "dlc-lies-of-p-overture",
+   "title": "Lies of P — DLC Overture",
+   "platform": "PS4",
+   "genre": "DLC",
+   "cover_url": null,
+   "kind": "dlc",
+   "baseGameId": "lies-of-p",
+   "baseTitle": "Lies of P",
+   "offers": [
+    {
+     "store": "ngcp",
+     "url": "https://ngcpgames.com.br/products/dlc-overture-lies-of-p-ps4-midia-digital-356764604",
+     "checked_at": "2026-12-13T09:35:00-03:00",
+     "status": "ok",
+     "primary": {
+      "pix": 75.9,
+      "list": 99.9
+     },
+     "secondary": {
+      "pix": 56.9
+     },
+     "rental": null,
+     "primary_url": "https://ngcpgames.com.br/products/dlc-overture-lies-of-p-ps4-midia-digital-356764604?variant=67779109552450",
+     "opens_on": "primary"
+    }
+   ]
+  }
+ ],
+ "source_note": "Preços reais conferidos nas páginas de produto em 13/12/2026 (~00:36–00:45). Primária no Pix em destaque; secundária/aluguel quando conferidos. Detroit: Become Human, Far Cry (6, 5, New Dawn, Primal e 4) e Days Gone conferidos em 13/12/2026 de manhã.",
+ "stores": [
+  {
+   "domain": "ngcpgames.com.br",
+   "id": "ngcp",
+   "name": "NGCP Games"
+  },
+  {
+   "domain": "fontedosgames.com.br",
+   "id": "fonte",
+   "name": "Fonte dos Games"
+  },
+  {
+   "domain": "dwgames.com.br",
+   "id": "dw",
+   "name": "DW Games"
+  },
+  {
+   "domain": "rafagamer.com",
+   "id": "rafa",
+   "name": "Rafa Gamer"
+  }
+ ],
+ "releases": [
+  {
+   "id": "lucky-luke-lonesome-cowboy",
+   "title": "Lucky Luke: The Lonesome Cowboy Collection",
+   "platforms": "PS4 · PS5",
+   "release_date": "2027-01-13",
+   "date_label": null,
+   "source": "Data listada por GameSpot e Metacritic (conferido em 13/12/2026).",
+   "note": null,
+   "cover_url": null,
+   "offers": []
+  },
+  {
+   "id": "terranigma",
+   "title": "Terranigma",
+   "platforms": "PS4 · PS5",
+   "release_date": "2027-01-14",
+   "date_label": null,
+   "source": "Relançamento anunciado para 14/01/2027 (conferido em 13/12/2026).",
+   "note": null,
+   "cover_url": null,
+   "offers": []
+  },
+  {
+   "id": "villion-code",
+   "title": "Villion: Code",
+   "platforms": "PS4 · PS5",
+   "release_date": "2027-01-26",
+   "date_label": null,
+   "source": "Data anunciada: 26/01/2027 (conferido em 13/12/2026).",
+   "note": null,
+   "cover_url": null,
+   "offers": []
+  },
+  {
+   "id": "fate-extra-record",
+   "title": "Fate/Extra Record",
+   "platforms": "PS4 · PS5",
+   "release_date": "2027-01-28",
+   "date_label": null,
+   "source": "PlayStation Blog: lançamento em 28/01/2027 no PS4 e PS5 (conferido em 13/12/2026).",
+   "note": null,
+   "cover_url": null,
+   "offers": []
+  },
+  {
+   "id": "he-man-dragon-pearl",
+   "title": "He-Man and the Masters of the Universe: Dragon Pearl of Destruction",
+   "platforms": "PS4 · PS5",
+   "release_date": "2027-02-04",
+   "date_label": null,
+   "source": "Data anunciada: 04/02/2027 (conferido em 13/12/2026).",
+   "note": null,
+   "cover_url": null,
+   "offers": []
+  },
+  {
+   "id": "melty-blood-twi-lumina",
+   "title": "Melty Blood: Twi-Lumina",
+   "platforms": "PS4 · PS5",
+   "release_date": "2027-04-22",
+   "date_label": null,
+   "source": "Data listada por GameSpot (conferido em 13/12/2026).",
+   "note": null,
+   "cover_url": null,
+   "offers": []
+  },
+  {
+   "id": "mega-man-dual-override",
+   "title": "Mega Man: Dual Override",
+   "platforms": "PS4 · PS5",
+   "release_date": null,
+   "date_label": "2027, sem data exata",
+   "source": "Anunciado para 2027 (primavera no hemisfério norte), com versão PS4 (conferido em 13/12/2026).",
+   "note": null,
+   "cover_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Mega_Man_Dual_Override_alt_cover.jpg/960px-Mega_Man_Dual_Override_alt_cover.jpg",
+   "offers": []
+  },
+  {
+   "id": "decapolice",
+   "title": "DECAPOLICE",
+   "platforms": "PS4 · PS5",
+   "release_date": null,
+   "date_label": "Sem data confirmada",
+   "source": "Anunciado para PS4 e PS5, mas adiado várias vezes e sem data fechada (conferido em 13/12/2026).",
+   "note": null,
+   "cover_url": null,
+   "offers": []
+  },
+  {
+   "id": "gta-vi",
+   "title": "Grand Theft Auto VI",
+   "platforms": "PS5 · Xbox Series X|S",
+   "release_date": "2026-11-19",
+   "date_label": null,
+   "source": "Lançado em 19/11/2026 só para PS5 e Xbox Series X|S — sem versão PS4 anunciada (conferido em 13/12/2026).",
+   "note": "Não roda no seu PS4. Preços abaixo são da versão PS5 nas suas lojas.",
+   "cover_url": "https://fontedosgames.com.br/wp-content/uploads/2026/06/gta.webp",
+   "offers": [
+    {
+     "store": "fonte",
+     "url": "https://fontedosgames.com.br/produto/grand-theft-auto-vi-ps5-midia-digital-gta-6-pre-venda/",
+     "checked_at": "2026-12-13T01:46:00-03:00",
+     "status": "ok",
+     "primary": {
+      "pix": 227.99,
+      "list": 239.99
+     },
+     "secondary": {
+      "pix": 155.0
+     },
+     "rental": null
+    },
+    {
+     "store": "ngcp",
+     "url": "https://ngcpgames.com.br/products/gta-6-grand-theft-auto-vi-ps5-midia-digital-400879096",
+     "checked_at": "2026-12-13T01:46:00-03:00",
+     "status": "ok",
+     "primary": {
+      "pix": 246.91,
+      "list": 259.9
+     },
+     "secondary": {
+      "pix": 170.91
+     },
+     "rental": null,
+     "primary_url": "https://ngcpgames.com.br/products/gta-6-grand-theft-auto-vi-ps5-midia-digital-400879096?variant=67779201139010",
+     "opens_on": "primary"
+    },
+    {
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/gta-6-ps5-midia-digital",
+     "checked_at": "2026-12-13T01:46:00-03:00",
+     "status": "ok",
+     "primary": {
+      "pix": 284.99,
+      "list": 299.99
+     },
+     "secondary": {
+      "pix": 237.49
+     },
+     "rental": null
+    }
+   ]
+  },
+  {
+   "id": "the-wolf-among-us-2",
+   "title": "The Wolf Among Us 2",
+   "platforms": "PS5 · Xbox Series X|S · PC",
+   "release_date": null,
+   "date_label": "2027, sem data exata",
+   "source": "Previsto para 2027; a lista oficial atual de plataformas não inclui PS4 (conferido em 13/12/2026).",
+   "note": "Sem versão PS4 anunciada por enquanto.",
+   "cover_url": null,
+   "offers": []
+  }
+ ]
+}
