@@ -359,7 +359,8 @@
     "online": true
    },
    "hltbHours": 13,
-   "metacritic": 89
+   "metacritic": 89,
+   "couple": true
   },
   {
    "cover_url": null,
@@ -3173,6 +3174,534 @@
      "status": "ok",
      "checked_at": "2026-12-13T14:35:01-03:00",
      "primary_url": "https://nexusgamesdigital.com/product/lies-of-p-overture-somente-dlc-ps4-midia-digital/?attribute_licenca=Prim%C3%A1ria",
+     "opens_on": "primary"
+    }
+   ]
+  },
+  {
+   "id": "a-way-out",
+   "title": "A Way Out",
+   "platform": "PS4",
+   "genre": "Cooperativo",
+   "cover_url": null,
+   "coop": {
+    "local": true,
+    "online": true
+   },
+   "couple": true,
+   "hltbHours": 6,
+   "metacritic": 79,
+   "offers": [
+    {
+     "store": "ngcp",
+     "url": "https://ngcpgames.com.br/products/a-way-out-ps4-midia-digital-354713327",
+     "primary": {
+      "pix": 33.15,
+      "list": 99.9
+     },
+     "secondary": {
+      "pix": 23.65
+     },
+     "rental": null,
+     "status": "ok",
+     "checked_at": "2026-12-13T16:20:31-03:00",
+     "primary_url": "https://ngcpgames.com.br/products/a-way-out-ps4-midia-digital-354713327?variant=67779042214210",
+     "opens_on": "primary"
+    },
+    {
+     "store": "fonte",
+     "url": "https://fontedosgames.com.br/produto/a-way-out-ps4-midia-digital/",
+     "primary": {
+      "pix": 22.8,
+      "list": null
+     },
+     "secondary": {
+      "pix": 16.15
+     },
+     "rental": {
+      "pix": 9.49,
+      "days": 10
+     },
+     "status": "ok",
+     "checked_at": "2026-12-13T16:20:33-03:00",
+     "primary_url": "https://fontedosgames.com.br/produto/a-way-out-ps4-midia-digital/?attribute_pa_tipo=jogos-digitais-primaria-ps4",
+     "opens_on": "primary"
+    },
+    {
+     "store": "dw",
+     "url": "https://www.dwgames.com.br/a-way-out-ps4-edicao-padrao-midia-digital/p",
+     "primary": {
+      "pix": 31.41,
+      "list": 109.9
+     },
+     "secondary": {
+      "pix": 26.91
+     },
+     "rental": null,
+     "status": "ok",
+     "checked_at": "2026-12-13T16:20:35-03:00",
+     "primary_url": null,
+     "opens_on": "secondary"
+    },
+    {
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/a-way-out-portugues-ps4-e-ps5-midia-digital",
+     "primary": {
+      "pix": 28.04,
+      "list": 99.99
+     },
+     "secondary": {
+      "pix": 22.43
+     },
+     "rental": {
+      "pix": 15.38,
+      "days": 11
+     },
+     "status": "ok",
+     "checked_at": "2026-12-13T16:20:38-03:00",
+     "primary_url": "https://www.rafagamer.com/products/a-way-out-portugues-ps4-e-ps5-midia-digital?variant=49924246044918",
+     "opens_on": "primary"
+    },
+    {
+     "store": "hometeky",
+     "url": "https://htgames.lojavirtualnuvem.com.br/produtos/a-way-out-ps4-primaria/",
+     "primary": {
+      "pix": 30.9,
+      "list": null
+     },
+     "secondary": null,
+     "rental": null,
+     "status": "ok",
+     "checked_at": "2026-12-13T16:20:40-03:00",
+     "primary_url": "https://htgames.lojavirtualnuvem.com.br/produtos/a-way-out-ps4-primaria/",
+     "opens_on": "primary"
+    },
+    {
+     "store": "nexus",
+     "url": "https://nexusgamesdigital.com/product/a-way-out-ps4-midia-digital/",
+     "primary": {
+      "pix": 62.91,
+      "list": null
+     },
+     "secondary": {
+      "pix": 44.91
+     },
+     "rental": null,
+     "status": "ok",
+     "checked_at": "2026-12-13T16:20:42-03:00",
+     "primary_url": "https://nexusgamesdigital.com/product/a-way-out-ps4-midia-digital/?attribute_licenca=Prim%C3%A1ria",
+     "opens_on": "primary"
+    }
+   ]
+  },
+  {
+   "id": "unravel-two",
+   "title": "Unravel Two",
+   "platform": "PS4",
+   "genre": "Cooperativo",
+   "cover_url": null,
+   "coop": {
+    "local": true,
+    "online": false
+   },
+   "couple": true,
+   "hltbHours": 6,
+   "metacritic": 81,
+   "offers": [
+    {
+     "store": "fonte",
+     "url": "https://fontedosgames.com.br/produto/unravel-two-playstation-4-midia-digital/",
+     "primary": {
+      "pix": 47.49,
+      "list": null
+     },
+     "secondary": {
+      "pix": 37.99
+     },
+     "rental": {
+      "pix": 8.55,
+      "days": 10
+     },
+     "status": "ok",
+     "checked_at": "2026-12-13T16:20:44-03:00",
+     "primary_url": "https://fontedosgames.com.br/produto/unravel-two-playstation-4-midia-digital/?attribute_pa_tipo=jogos-digitais-primaria-ps4",
+     "opens_on": "primary"
+    },
+    {
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/unravel-two-ps4-e-ps5-midia-digital",
+     "primary": {
+      "pix": 47.49,
+      "list": null
+     },
+     "secondary": {
+      "pix": 37.99
+     },
+     "rental": {
+      "pix": 4.74,
+      "days": 11
+     },
+     "status": "ok",
+     "checked_at": "2026-12-13T16:20:46-03:00",
+     "primary_url": "https://www.rafagamer.com/products/unravel-two-ps4-e-ps5-midia-digital?variant=51453636673782",
+     "opens_on": "primary"
+    },
+    {
+     "store": "hometeky",
+     "url": "https://htgames.lojavirtualnuvem.com.br/produtos/unravel-two-ps4-primaria/",
+     "primary": {
+      "pix": 10.9,
+      "list": null
+     },
+     "secondary": {
+      "pix": 5.9
+     },
+     "rental": null,
+     "status": "ok",
+     "checked_at": "2026-12-13T16:20:48-03:00",
+     "primary_url": "https://htgames.lojavirtualnuvem.com.br/produtos/unravel-two-ps4-primaria/",
+     "opens_on": "primary"
+    },
+    {
+     "store": "nexus",
+     "url": "https://nexusgamesdigital.com/product/unravel-two-ps4-midia-digital/",
+     "primary": {
+      "pix": 71.91,
+      "list": null
+     },
+     "secondary": {
+      "pix": 53.91
+     },
+     "rental": null,
+     "status": "ok",
+     "checked_at": "2026-12-13T16:20:50-03:00",
+     "primary_url": "https://nexusgamesdigital.com/product/unravel-two-ps4-midia-digital/?attribute_licenca=Prim%C3%A1ria",
+     "opens_on": "primary"
+    }
+   ]
+  },
+  {
+   "id": "overcooked-2",
+   "title": "Overcooked! 2",
+   "platform": "PS4",
+   "genre": "Cooperativo",
+   "cover_url": null,
+   "coop": {
+    "local": true,
+    "online": true
+   },
+   "couple": true,
+   "hltbHours": 7,
+   "metacritic": 81,
+   "offers": [
+    {
+     "store": "ngcp",
+     "url": "https://ngcpgames.com.br/products/overcooked-2-ps4-midia-digital-354896424",
+     "primary": {
+      "pix": 37.9,
+      "list": 99.99
+     },
+     "secondary": {
+      "pix": 28.4
+     },
+     "rental": null,
+     "status": "ok",
+     "checked_at": "2026-12-13T16:20:51-03:00",
+     "primary_url": "https://ngcpgames.com.br/products/overcooked-2-ps4-midia-digital-354896424?variant=67779100672322",
+     "opens_on": "primary"
+    },
+    {
+     "store": "fonte",
+     "url": "https://fontedosgames.com.br/produto/overcooked-2-ps4-midia-digital/",
+     "primary": {
+      "pix": 52.24,
+      "list": null
+     },
+     "secondary": {
+      "pix": 26.6
+     },
+     "rental": {
+      "pix": 19.0,
+      "days": 10
+     },
+     "status": "ok",
+     "checked_at": "2026-12-13T16:20:52-03:00",
+     "primary_url": "https://fontedosgames.com.br/produto/overcooked-2-ps4-midia-digital/?attribute_pa_tipo=jogos-digitais-primaria-ps4",
+     "opens_on": "primary"
+    },
+    {
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/overcooked-2-ps4-midia-digital",
+     "primary": {
+      "pix": 37.99,
+      "list": 69.99
+     },
+     "secondary": {
+      "pix": 28.49
+     },
+     "rental": {
+      "pix": 11.54,
+      "days": 11
+     },
+     "status": "ok",
+     "checked_at": "2026-12-13T16:20:57-03:00",
+     "primary_url": "https://www.rafagamer.com/products/overcooked-2-ps4-midia-digital?variant=49091580461302",
+     "opens_on": "primary"
+    },
+    {
+     "store": "nexus",
+     "url": "https://nexusgamesdigital.com/product/overcooked-2-ps4-midia-digital/",
+     "primary": {
+      "pix": 53.91,
+      "list": null
+     },
+     "secondary": {
+      "pix": 40.41
+     },
+     "rental": null,
+     "status": "ok",
+     "checked_at": "2026-12-13T16:20:58-03:00",
+     "primary_url": "https://nexusgamesdigital.com/product/overcooked-2-ps4-midia-digital/?attribute_licenca=Prim%C3%A1ria",
+     "opens_on": "primary"
+    }
+   ]
+  },
+  {
+   "id": "moving-out",
+   "title": "Moving Out",
+   "platform": "PS4",
+   "genre": "Cooperativo",
+   "cover_url": null,
+   "coop": {
+    "local": true,
+    "online": false
+   },
+   "couple": true,
+   "hltbHours": 6,
+   "metacritic": 76,
+   "offers": [
+    {
+     "store": "fonte",
+     "url": "https://fontedosgames.com.br/produto/moving-out-ps4-midia-digital/",
+     "primary": {
+      "pix": 94.99,
+      "list": null
+     },
+     "secondary": {
+      "pix": 66.49
+     },
+     "rental": {
+      "pix": 14.24,
+      "days": 10
+     },
+     "status": "ok",
+     "checked_at": "2026-12-13T16:21:07-03:00",
+     "primary_url": "https://fontedosgames.com.br/produto/moving-out-ps4-midia-digital/?attribute_pa_tipo=jogos-digitais-primaria-ps4",
+     "opens_on": "primary"
+    },
+    {
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/moving-out-ps4-e-ps5-midia-digital",
+     "primary": {
+      "pix": 28.49,
+      "list": null
+     },
+     "secondary": {
+      "pix": 23.74
+     },
+     "rental": {
+      "pix": 14.24,
+      "days": 11
+     },
+     "status": "ok",
+     "checked_at": "2026-12-13T16:21:09-03:00",
+     "primary_url": "https://www.rafagamer.com/products/moving-out-ps4-e-ps5-midia-digital?variant=50870585590006",
+     "opens_on": "primary"
+    }
+   ]
+  },
+  {
+   "id": "rayman-legends",
+   "title": "Rayman Legends",
+   "platform": "PS4",
+   "genre": "Plataforma",
+   "cover_url": null,
+   "coop": {
+    "local": true,
+    "online": false
+   },
+   "couple": true,
+   "hltbHours": 11,
+   "metacritic": 91,
+   "offers": [
+    {
+     "store": "ngcp",
+     "url": "https://ngcpgames.com.br/products/rayman-legends-ps4-midia-digital-363734788",
+     "primary": {
+      "pix": 28.4,
+      "list": 49.9
+     },
+     "secondary": {
+      "pix": 23.65
+     },
+     "rental": null,
+     "status": "ok",
+     "checked_at": "2026-12-13T16:21:18-03:00",
+     "primary_url": "https://ngcpgames.com.br/products/rayman-legends-ps4-midia-digital-363734788?variant=67779114893634",
+     "opens_on": "primary"
+    },
+    {
+     "store": "fonte",
+     "url": "https://fontedosgames.com.br/produto/rayman-legends-playstation-4-midia-digital/",
+     "primary": {
+      "pix": 36.1,
+      "list": null
+     },
+     "secondary": {
+      "pix": 25.65
+     },
+     "rental": {
+      "pix": 7.6,
+      "days": 10
+     },
+     "status": "ok",
+     "checked_at": "2026-12-13T16:21:20-03:00",
+     "primary_url": "https://fontedosgames.com.br/produto/rayman-legends-playstation-4-midia-digital/?attribute_pa_tipo=jogos-digitais-primaria-ps4",
+     "opens_on": "primary"
+    },
+    {
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/rayman-legends-ps4-e-ps5-midia-digital",
+     "primary": {
+      "pix": 56.99,
+      "list": null
+     },
+     "secondary": {
+      "pix": 37.99
+     },
+     "rental": {
+      "pix": 18.99,
+      "days": 11
+     },
+     "status": "ok",
+     "checked_at": "2026-12-13T16:21:22-03:00",
+     "primary_url": "https://www.rafagamer.com/products/rayman-legends-ps4-e-ps5-midia-digital?variant=51927037378806",
+     "opens_on": "primary"
+    },
+    {
+     "store": "hometeky",
+     "url": "https://htgames.lojavirtualnuvem.com.br/produtos/rayman-legends-ps4-primaria/",
+     "primary": {
+      "pix": 13.9,
+      "list": null
+     },
+     "secondary": null,
+     "rental": null,
+     "status": "ok",
+     "checked_at": "2026-12-13T16:21:23-03:00",
+     "primary_url": "https://htgames.lojavirtualnuvem.com.br/produtos/rayman-legends-ps4-primaria/",
+     "opens_on": "primary"
+    }
+   ]
+  },
+  {
+   "id": "lego-marvel-super-heroes-2",
+   "title": "LEGO Marvel Super Heroes 2",
+   "platform": "PS4",
+   "genre": "Aventura",
+   "cover_url": null,
+   "coop": {
+    "local": true,
+    "online": false
+   },
+   "couple": true,
+   "hltbHours": 12,
+   "metacritic": 73,
+   "offers": [
+    {
+     "store": "ngcp",
+     "url": "https://ngcpgames.com.br/products/lego-marvel-super-heroes-2-ps4-midia-digital-354713204",
+     "primary": {
+      "pix": 28.4,
+      "list": 59.9
+     },
+     "secondary": {
+      "pix": 18.9
+     },
+     "rental": null,
+     "status": "ok",
+     "checked_at": "2026-12-13T16:21:25-03:00",
+     "primary_url": "https://ngcpgames.com.br/products/lego-marvel-super-heroes-2-ps4-midia-digital-354713204?variant=67779034251586",
+     "opens_on": "primary"
+    },
+    {
+     "store": "fonte",
+     "url": "https://fontedosgames.com.br/produto/lego-marvel-super-heroes-2-portugues-playstation-4-midia-digital/",
+     "primary": {
+      "pix": 15.83,
+      "list": null
+     },
+     "secondary": {
+      "pix": 11.4
+     },
+     "rental": {
+      "pix": 9.49,
+      "days": 10
+     },
+     "status": "ok",
+     "checked_at": "2026-12-13T16:21:26-03:00",
+     "primary_url": "https://fontedosgames.com.br/produto/lego-marvel-super-heroes-2-portugues-playstation-4-midia-digital/?attribute_pa_tipo=jogos-digitais-primaria-ps4",
+     "opens_on": "primary"
+    },
+    {
+     "store": "rafa",
+     "url": "https://www.rafagamer.com/products/lego-marvel-super-heroes-2-ps4-e-ps5-midia-digital",
+     "primary": {
+      "pix": 28.49,
+      "list": null
+     },
+     "secondary": {
+      "pix": 23.74
+     },
+     "rental": {
+      "pix": 2.84,
+      "days": 11
+     },
+     "status": "ok",
+     "checked_at": "2026-12-13T16:21:28-03:00",
+     "primary_url": "https://www.rafagamer.com/products/lego-marvel-super-heroes-2-ps4-e-ps5-midia-digital?variant=50870563504374",
+     "opens_on": "primary"
+    },
+    {
+     "store": "hometeky",
+     "url": "https://htgames.lojavirtualnuvem.com.br/produtos/lego-marvel-super-heroes-2-ps4-primaria/",
+     "primary": {
+      "pix": 20.9,
+      "list": null
+     },
+     "secondary": {
+      "pix": 10.9
+     },
+     "rental": null,
+     "status": "ok",
+     "checked_at": "2026-12-13T16:21:29-03:00",
+     "primary_url": "https://htgames.lojavirtualnuvem.com.br/produtos/lego-marvel-super-heroes-2-ps4-primaria/",
+     "opens_on": "primary"
+    },
+    {
+     "store": "nexus",
+     "url": "https://nexusgamesdigital.com/product/lego-marvel-super-heroes-2-ps4-midia-digital/",
+     "primary": {
+      "pix": 13.41,
+      "list": 59.9
+     },
+     "secondary": {
+      "pix": 10.71
+     },
+     "rental": null,
+     "status": "ok",
+     "checked_at": "2026-12-13T16:21:32-03:00",
+     "primary_url": "https://nexusgamesdigital.com/product/lego-marvel-super-heroes-2-ps4-midia-digital/?attribute_licenca=Prim%C3%A1ria",
      "opens_on": "primary"
     }
    ]

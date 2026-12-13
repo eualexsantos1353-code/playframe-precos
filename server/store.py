@@ -207,7 +207,7 @@ def catalog(db_path=None, seed_path=None):
         for game in seed["games"]:
             games.append({**{k: game.get(k) for k in
                              ("id", "title", "platform", "genre", "cover_url", "kind",
-                              "baseGameId", "baseTitle", "coop", "hltbHours", "metacritic")},
+                              "baseGameId", "baseTitle", "coop", "couple", "hltbHours", "metacritic")},
                           "offers": merged_offers(conn, game["id"], game["offers"])})
         for rel in seed.get("releases", []):
             releases.append({

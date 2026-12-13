@@ -47,7 +47,7 @@ def _alert_allowed(alert, catalog, cfg):
     if prefs.get("radar"):
         genres = cfg.get("genres") or []
         game = next((g for g in catalog["games"] if g["id"] == alert.get("game_id")), None)
-        if game and genres and game.get("genre") not in genres and not game.get("coop"):
+        if game and genres and game.get("genre") not in genres and not game.get("couple"):
             return False
     return True
 
