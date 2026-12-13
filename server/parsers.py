@@ -162,17 +162,29 @@ def parse_shopify(store, url, fetcher=fetch, context=None):
     return _require_primary(result, store, url)
 
 
-# ------------------------------------------------------- Fonte (WooCommerce)
-# Variacoes em data-product_variations (JSON): attribute_pa_tipo com valores
-# tipo "jogos-digitais-primaria-ps4", display_price = preco-base,
-# display_regular_price = preco "de". Banner da loja confirma "5% OFF no Pix".
+# ------------------------------------------- WooCommerce (Fonte e Nexus)
+# Variacoes em data-product_variations (JSON): Fonte usa attribute_pa_tipo
+# ("jogos-digitais-primaria-ps4"), Nexus usa attribute_licenca ("Primária");
+# display_price = preco-base, display_regular_price = preco "de".
+# Desconto do Pix confirmado na pagina: Fonte "5% OFF no Pix";
+# Nexus "Pix pela Woovi com 10% de desconto" / "10% OFF" junto de Pix.
 
-def parse_fonte(url, fetcher=fetch, context=None):
+def _woo_pix_discount(store, page):
+    patterns = [
+        r"(\d+(?:[.,]\d+)?)\s*%\s*OFF\s*no\s*Pix",
+        r"Pix[^<]{0,40}?com\s*(\d+(?:[.,]\d+)?)\s*%\s*de\s*desconto",
+        r"(\d+(?:[.,]\d+)?)\s*%\s*de\s*desconto[^<]{0,40}?Pix",
+    ]
+    for pat in patterns:
+        m = re.search(pat, page, re.I)
+        if m:
+            return float(m.group(1).replace(",", "."))
+    raise ParseError(f"{store}: desconto do Pix nao confirmado na pagina; preco nao calculado")
+
+
+def parse_woo(store, url, fetcher=fetch, context=None):
     page = fetcher(url)
-    m = re.search(r"(\d+(?:[.,]\d+)?)\s*%\s*OFF\s*no\s*Pix", page, re.I)
-    if not m:
-        raise ParseError("fonte: desconto do Pix nao confirmado na pagina; preco nao calculado")
-    discount = float(m.group(1).replace(",", "."))
+    discount = _woo_pix_discount(store, page)
 
     result = empty_result()
     attr = re.search(r'data-product_variations="([^"]+)"', page)
@@ -180,12 +192,15 @@ def parse_fonte(url, fetcher=fetch, context=None):
         try:
             variations = json.loads(html_lib.unescape(attr.group(1)))
         except ValueError as e:
-            raise ParseError("fonte: JSON de variacoes invalido") from e
+            raise ParseError(f"{store}: JSON de variacoes invalido") from e
         for v in variations:
             label = " ".join(str(x) for x in (v.get("attributes") or {}).values())
             kind = classify(label.replace("-", " "))
             if not kind or is_ps5_only(label):
                 continue
+            if "expans" in norm(label) and "somente" not in norm(label) \
+                    and "jogo" in norm(label):
+                continue  # DLC: vale "somente expansao", nao jogo+expansao
             base = v.get("display_price")
             if not base:
                 continue
@@ -193,9 +208,11 @@ def parse_fonte(url, fetcher=fetch, context=None):
             if kind == "primary":
                 attrs = v.get("attributes") or {}
                 if attrs:
-                    k, val = next(iter(attrs.items()))
+                    from urllib.parse import quote
+                    qs = "&".join(f"{k}={quote(str(val))}"
+                                  for k, val in attrs.items() if val)
                     sep = "&" if "?" in url else "?"
-                    result["primary_url"] = f"{url}{sep}{k}={val}"
+                    result["primary_url"] = f"{url}{sep}{qs}"
                     result["opens_on"] = "primary"
                 regular = v.get("display_regular_price")
                 entry["list"] = float(regular) if regular and float(regular) > float(base) else None
@@ -203,7 +220,7 @@ def parse_fonte(url, fetcher=fetch, context=None):
             if kind == "rental":
                 entry["days"] = rental_days(label.replace("-", " "))
             result[kind] = entry
-        return _require_primary(result, "fonte", url)
+        return _require_primary(result, store, url)
 
     # Produto simples (sem variacoes): so aceita preco Pix explicito na pagina
     m = re.search(r"Prim[aá]ria\s*R\$\s*([\d.]+,\d{2})\s*no\s*Pix", page, re.I)
@@ -211,7 +228,7 @@ def parse_fonte(url, fetcher=fetch, context=None):
         result["primary"] = {"pix": float(m.group(1).replace(".", "").replace(",", ".")),
                              "list": None}
         return result
-    raise ParseError(f"fonte: sem variacoes nem preco Pix explicito em {url}")
+    raise ParseError(f"{store}: sem variacoes nem preco Pix explicito em {url}")
 
 
 # ------------------------------------------------------------ DW (Yampi)
@@ -255,10 +272,52 @@ def parse_dw(url, fetcher=fetch, context=None):
     return _require_primary(result, "dw", url)
 
 
+# ------------------------------------------------- Hometeky (Nuvemshop)
+# Primaria e secundaria sao PRODUTOS separados (slug ...-ps4-primaria /
+# ...-ps4-secundaria): a URL da oferta ja e a da primaria, sem vitrine.
+# Preco do produto em id="price_display" data-product-price="<centavos>".
+# Pix confirmado na pagina ("Pix 0% de desconto pagando com Pix").
+
+def _hometeky_price(page, url):
+    m = re.search(r'id="price_display"\s+data-product-price="(\d+)"', page)
+    if not m:
+        raise ParseError(f"hometeky: preco do produto nao encontrado em {url}")
+    d = re.search(r"(\d+(?:[.,]\d+)?)%\s*de\s*desconto(?:\s|<[^>]+>)*pagando\s*com\s*Pix",
+                  page, re.I)
+    if not d:
+        raise ParseError("hometeky: desconto do Pix nao confirmado na pagina; "
+                         "preco nao calculado")
+    discount = float(d.group(1).replace(",", "."))
+    return pix_from_base(int(m.group(1)) / 100.0, discount)
+
+
+def parse_hometeky(url, fetcher=fetch, context=None):
+    if "primaria" not in norm(url):
+        raise ParseError(f"hometeky: URL nao e do produto primaria: {url}")
+    page = fetcher(url)
+    result = empty_result()
+    result["primary"] = {"pix": _hometeky_price(page, url), "list": None}
+    result["primary_url"] = url
+    result["opens_on"] = "primary"
+    stock = re.search(r'twitter:data2" content="(\d+)"', page)
+    result["available"] = int(stock.group(1)) > 0 if stock else None
+    # Secundaria: produto irmao (mesmo slug trocando primaria->secundaria).
+    # Se nao existir, fica sem secundaria -- nunca chuta preco.
+    sibling = url.replace("-primaria", "-secundaria")
+    if sibling != url:
+        try:
+            result["secondary"] = {"pix": _hometeky_price(fetcher(sibling), sibling)}
+        except ParseError:
+            pass
+    return _require_primary(result, "hometeky", url)
+
+
 PARSERS = {
     "ngcp": lambda url, fetcher, context: parse_shopify("ngcp", url, fetcher, context),
     "rafa": lambda url, fetcher, context: parse_shopify("rafa", url, fetcher, context),
-    "fonte": lambda url, fetcher, context: parse_fonte(url, fetcher, context),
+    "fonte": lambda url, fetcher, context: parse_woo("fonte", url, fetcher, context),
+    "nexus": lambda url, fetcher, context: parse_woo("nexus", url, fetcher, context),
+    "hometeky": lambda url, fetcher, context: parse_hometeky(url, fetcher, context),
     "dw": lambda url, fetcher, context: parse_dw(url, fetcher, context),
 }
 
