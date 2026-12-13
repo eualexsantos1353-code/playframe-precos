@@ -14,6 +14,8 @@ HOME_PAGES = {
     "fonte": "https://fontedosgames.com.br/",
     "dw": "https://www.dwgames.com.br/",
     "rafa": "https://www.rafagamer.com/",
+    "hometeky": "https://htgames.lojavirtualnuvem.com.br/",
+    "nexus": "https://nexusgamesdigital.com/",
 }
 
 
