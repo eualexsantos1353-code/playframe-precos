@@ -28,19 +28,24 @@ jobs:
           python-version: "3.12"
       # Estado (SQLite com histórico/alertas) mora em state/playframe.db
       # neste mesmo repo: é só histórico de preços públicos.
-      # Push (Expo) só se o secret EXPO_PUSH_TOKEN existir neste repo;
-      # o valor nunca fica no código.
-      - name: Conferir preços nas 4 lojas
+      # Push FCM só com os secrets FCM_DEVICE_TOKEN +
+      # FCM_SERVICE_ACCOUNT_JSON; alvos/regras pessoais só via secret
+      # PLAYFRAME_PUSH_CONFIG_JSON. Valores nunca ficam no código.
+      - name: Conferir preços nas 6 lojas
         env:
-          EXPO_PUSH_TOKEN: ${{ secrets.EXPO_PUSH_TOKEN }}
+                    FCM_DEVICE_TOKEN: ${{ secrets.FCM_DEVICE_TOKEN }}
+          FCM_SERVICE_ACCOUNT_JSON: ${{ secrets.FCM_SERVICE_ACCOUNT_JSON }}
+          PLAYFRAME_PUSH_CONFIG_JSON: ${{ secrets.PLAYFRAME_PUSH_CONFIG_JSON }}
           PLAYFRAME_DB: state/playframe.db
           PLAYFRAME_OUT: .
-        run: python3 cloud/check_cloud.py
+        run: |
+          pip install -q google-auth
+          python3 cloud/check_cloud.py
       - name: Publicar preços e estado atualizados
         run: |
           git config user.name "Playframe verificador"
           git config user.email "actions@github.com"
-          git add catalog.json alerts.json lowest.json history.json status.json state/playframe.db
+          git add catalog.json alerts.json lowest.json history.json status.json state/playframe.db state/target_hits.json 2>/dev/null || git add catalog.json alerts.json lowest.json history.json status.json state/playframe.db
           if git diff --cached --quiet; then
             echo "Nada mudou nesta conferência."
           else

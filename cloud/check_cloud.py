@@ -2,7 +2,8 @@
 Termux, grava histórico num SQLite em state/playframe.db e
 publica JSON na raiz deste repo (catálogo/alertas/menores/histórico) para o app buscar.
 Só preços e alertas — nenhum dado da conta PlayStation passa por aqui.
-Push (Expo) só se EXPO_PUSH_TOKEN estiver nos secrets do repositório."""
+Push FCM só com os secrets FCM_DEVICE_TOKEN + FCM_SERVICE_ACCOUNT_JSON;
+alvos/regras pessoais só via secret PLAYFRAME_PUSH_CONFIG_JSON."""
 import json
 import os
 import sys
@@ -15,25 +16,121 @@ DB = os.environ.get("PLAYFRAME_DB", "state/playframe.db")
 OUT = os.environ.get("PLAYFRAME_OUT", ".")
 
 
+def _push_config():
+    """Config pessoal (alvos, jogos que ele já tem, gêneros, regras) vem
+    SÓ de secret do repo (PLAYFRAME_PUSH_CONFIG_JSON) — nunca de arquivo
+    no repo público. Sem o secret, push é genérico (queda/flash/cupom)."""
+    raw = os.environ.get("PLAYFRAME_PUSH_CONFIG_JSON", "").strip()
+    if not raw:
+        return {}
+    try:
+        cfg = json.loads(raw)
+        return cfg if isinstance(cfg, dict) else {}
+    except Exception:
+        print("[push] PLAYFRAME_PUSH_CONFIG_JSON invalido, ignorando")
+        return {}
+
+
+def _alert_allowed(alert, catalog, cfg):
+    """Anti-spam, radar e 'ja tenho' tambem no push com app fechado."""
+    if alert.get("type") in ("coupon", "target_hit"):
+        return True
+    prefs = cfg.get("prefs") or {}
+    owned = set(cfg.get("owned") or [])
+    if prefs.get("hideOwned", True) and alert.get("game_id") in owned:
+        return False
+    if prefs.get("antiSpam", True):
+        old, new = alert.get("old_pix"), alert.get("new_pix")
+        pct = (old - new) / old * 100 if old and new else None
+        if alert.get("type") != "flash_sale" and not (pct is not None and pct >= 30):
+            return False
+    if prefs.get("radar"):
+        genres = cfg.get("genres") or []
+        game = next((g for g in catalog["games"] if g["id"] == alert.get("game_id")), None)
+        if game and genres and game.get("genre") not in genres and not game.get("coop"):
+            return False
+    return True
+
+
+def _target_alerts(catalog, cfg, seen_path="state/target_hits.json"):
+    """Alvo de preco pela nuvem: alvos vem do secret, preco vem da
+    conferencia real. Avisa uma vez por preco (nao repete o mesmo hit)."""
+    targets = cfg.get("targets") or []
+    if not targets:
+        return []
+    try:
+        with open(seen_path, encoding="utf-8") as f:
+            seen = json.load(f)
+    except Exception:
+        seen = {}
+    out = []
+    games = {g["id"]: g for g in catalog["games"]}
+    for t in targets:
+        game = games.get(t.get("game_id"))
+        target = t.get("target_pix")
+        if not game or target is None:
+            continue
+        offers = [o for o in game["offers"] if o.get("primary")]
+        if not offers:
+            continue
+        best = min(offers, key=lambda o: o["primary"]["pix"])
+        pix = best["primary"]["pix"]
+        if pix <= target and seen.get(game["id"]) != pix:
+            seen[game["id"]] = pix
+            out.append({
+                "id": f"target-{game['id']}-{pix}",
+                "type": "target_hit",
+                "game_id": game["id"],
+                "title": game["title"],
+                "message": "Primaria por R$ %s no Pix (%s) - seu alvo era R$ %s." % (
+                    f"{pix:.2f}".replace(".", ","), best["store"],
+                    f"{target:.2f}".replace(".", ",")),
+            })
+    os.makedirs(os.path.dirname(seen_path), exist_ok=True)
+    with open(seen_path, "w", encoding="utf-8") as f:
+        json.dump(seen, f)
+    return out
+
+
 def send_push(alerts):
-    token = os.environ.get("EXPO_PUSH_TOKEN", "").strip()
-    if not token or not alerts:
-        print(f"[push] sem token ou sem alerta novo ({len(alerts)} alertas)")
+    """Push FCM (Firebase) com o app fechado. Precisa de dois secrets:
+    FCM_DEVICE_TOKEN (token gerado no app) e FCM_SERVICE_ACCOUNT_JSON
+    (chave da conta de servico do projeto Firebase Playframe).
+    Sem os secrets, nada e enviado e o aviso segue ao abrir o app."""
+    token = os.environ.get("FCM_DEVICE_TOKEN", "").strip()
+    sa_raw = os.environ.get("FCM_SERVICE_ACCOUNT_JSON", "").strip()
+    if not token or not sa_raw or not alerts:
+        print(f"[push] sem token/conta de servico ou sem alerta novo ({len(alerts)} alertas)")
         return
-    messages = [{
-        "to": token,
-        "title": a.get("title") or "Promoção no Playframe",
-        "body": a.get("message") or "",
-        "sound": "default",
-    } for a in alerts[:5]]
-    req = urllib.request.Request(
-        "https://exp.host/--/api/v2/push/send",
-        data=json.dumps(messages).encode(),
-        headers={"Content-Type": "application/json", "Accept": "application/json"},
-        method="POST",
-    )
-    with urllib.request.urlopen(req, timeout=30) as res:
-        print("[push] Expo respondeu", res.status, res.read()[:300])
+    from google.auth.transport.requests import Request
+    from google.oauth2 import service_account
+
+    sa = json.loads(sa_raw)
+    creds = service_account.Credentials.from_service_account_info(
+        sa, scopes=["https://www.googleapis.com/auth/firebase.messaging"])
+    creds.refresh(Request())
+    project = sa.get("project_id")
+    titles = {"price_drop": "Caiu o preco", "flash_sale": "Promocao relampago",
+              "target_hit": "Preco-alvo atingido", "coupon": "Cupom novo"}
+    for a in alerts[:5]:
+        payload = {"message": {
+            "token": token,
+            "notification": {
+                "title": titles.get(a.get("type"), "Playframe"),
+                "body": f"{a.get('title') or ''} - {a.get('message') or ''}".strip(" -"),
+            },
+            "android": {"priority": "high",
+                        "notification": {"channel_id": "precos", "sound": "default"}},
+        }}
+        req = urllib.request.Request(
+            f"https://fcm.googleapis.com/v1/projects/{project}/messages:send",
+            data=json.dumps(payload).encode(),
+            headers={"Content-Type": "application/json",
+                     "Authorization": f"Bearer {creds.token}"},
+            method="POST",
+        )
+        with urllib.request.urlopen(req, timeout=30) as res:
+            print("[push] FCM respondeu", res.status)
 
 
 def main():
@@ -61,7 +158,10 @@ def main():
         with open(os.path.join(OUT, name), "w", encoding="utf-8") as f:
             json.dump(payload, f, ensure_ascii=False)
     try:
-        send_push(new_alerts)
+        cfg = _push_config()
+        push_alerts = [a for a in new_alerts if _alert_allowed(a, catalog, cfg)]
+        push_alerts += _target_alerts(catalog, cfg)
+        send_push(push_alerts)
     except Exception as e:  # push falhar não derruba a conferência
         print("[push] erro:", e)
 
