@@ -1,7 +1,8 @@
 # Playframe — servidor verificador de preços
 
 Confere sozinho o preço da **licença primária no Pix** dos jogos PS4 nas
-4 lojas (NGCP Games, Fonte dos Games, DW Games, Rafa Gamer), guarda
+6 lojas (NGCP Games, Fonte dos Games, DW Games, Rafa Gamer,
+Hometeky Games e Nexus Games), guarda
 histórico em SQLite e gera alertas de queda de preço, flash sale
 (queda ≥ 15%), cupom novo e preço-alvo atingido.
 
