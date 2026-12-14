@@ -14,6 +14,10 @@ on:
         description: "Enviar notificacao teste"
         type: boolean
         default: false
+      teste_radar:
+        description: "Enviar 1 alerta real do radar (prova)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -44,6 +48,8 @@ jobs:
           PLAYFRAME_DB: state/playframe.db
           PLAYFRAME_OUT: .
           PLAYFRAME_TEST_PUSH: ${{ inputs.teste_push && '1' || '0' }}
+          PLAYFRAME_TEST_RADAR: ${{ inputs.teste_radar && '1' || '0' }}
+          PLAYFRAME_RADAR: "1"
         run: |
           pip install -q google-auth requests
           python3 cloud/check_cloud.py

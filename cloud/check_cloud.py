@@ -25,7 +25,14 @@ def _push_config():
         return {}
     try:
         cfg = json.loads(raw)
-        return cfg if isinstance(cfg, dict) else {}
+        if not isinstance(cfg, dict):
+            return {}
+        # Usuario pediu radar ligado ("quero tudo"): PLAYFRAME_RADAR=1 no
+        # workflow liga o radar sem precisar reescrever o secret (que
+        # guarda alvos/jogos/generos e nao pode ser lido de volta).
+        if os.environ.get("PLAYFRAME_RADAR") == "1":
+            cfg.setdefault("prefs", {})["radar"] = True
+        return cfg
     except Exception:
         print("[push] PLAYFRAME_PUSH_CONFIG_JSON invalido, ignorando")
         return {}
@@ -39,15 +46,22 @@ def _alert_allowed(alert, catalog, cfg):
     owned = set(cfg.get("owned") or [])
     if prefs.get("hideOwned", True) and alert.get("game_id") in owned:
         return False
+    # Radar ADITIVO: queda >=15% sempre avisa; com radar ligado, genero
+    # dele/casal/DLC de jogo dele/alvo avisa tambem em queda >=5%.
+    genres = cfg.get("genres") or []
+    game = next((g for g in catalog["games"] if g["id"] == alert.get("game_id")), None)
+    target_ids = {t.get("game_id") for t in (cfg.get("targets") or [])}
+    dlc_of_owned = bool(game and game.get("baseGameId") in owned)
+    radar_match = bool(game and (dlc_of_owned or game.get("couple")
+                                 or game.get("genre") in genres
+                                 or game["id"] in target_ids))
     if prefs.get("antiSpam", True):
         old, new = alert.get("old_pix"), alert.get("new_pix")
         pct = (old - new) / old * 100 if old and new else None
-        if alert.get("type") != "flash_sale" and not (pct is not None and pct >= 15):
-            return False
-    if prefs.get("radar"):
-        genres = cfg.get("genres") or []
-        game = next((g for g in catalog["games"] if g["id"] == alert.get("game_id")), None)
-        if game and genres and game.get("genre") not in genres and not game.get("couple"):
+        big = pct is not None and pct >= 15
+        radar_drop = bool(prefs.get("radar") and radar_match
+                          and pct is not None and pct >= 5)
+        if alert.get("type") != "flash_sale" and not big and not radar_drop:
             return False
     return True
 
@@ -111,7 +125,8 @@ def send_push(alerts):
     creds.refresh(Request())
     project = sa.get("project_id")
     titles = {"price_drop": "Caiu o preco", "flash_sale": "Promocao relampago",
-              "target_hit": "Preco-alvo atingido", "coupon": "Cupom novo"}
+              "target_hit": "Preco-alvo atingido", "coupon": "Cupom novo",
+              "radar": "Radar pra voce"}
     for a in alerts[:5]:
         payload = {"message": {
             "token": token,
@@ -167,6 +182,15 @@ def main():
         with open(os.path.join(OUT, name), "w", encoding="utf-8") as f:
             json.dump(payload, f, ensure_ascii=False)
     try:
+        cfg0 = _push_config()
+        if os.environ.get("PLAYFRAME_TEST_RADAR") == "1":
+            # Prova do radar com queda REAL recente que passa nas regras
+            # (genero dele/casal/DLC de jogo dele/alvo), primaria no Pix.
+            radar_alerts = [dict(a, type="radar") for a in alerts
+                            if _alert_allowed(a, catalog, cfg0)]
+            print("[radar] alertas reais que passam no radar:", len(radar_alerts))
+            if radar_alerts:
+                send_push(radar_alerts[:1])
         if os.environ.get("PLAYFRAME_TEST_PUSH") == "1":
             send_push([{"type": "price_drop", "title": "Playframe",
                         "message": "Aviso teste: notificacoes ativadas e conferindo precos."}])
