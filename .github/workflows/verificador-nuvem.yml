@@ -7,8 +7,13 @@ name: Verificador nuvem (preços a cada 2h)
 
 on:
   schedule:
-    - cron: "17 */2 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
+    inputs:
+      teste_push:
+        description: "Enviar notificacao teste"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -38,6 +43,7 @@ jobs:
           PLAYFRAME_PUSH_CONFIG_JSON: ${{ secrets.PLAYFRAME_PUSH_CONFIG_JSON }}
           PLAYFRAME_DB: state/playframe.db
           PLAYFRAME_OUT: .
+          PLAYFRAME_TEST_PUSH: ${{ inputs.teste_push && '1' || '0' }}
         run: |
           pip install -q google-auth
           python3 cloud/check_cloud.py

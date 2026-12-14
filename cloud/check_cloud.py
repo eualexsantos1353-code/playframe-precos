@@ -42,7 +42,7 @@ def _alert_allowed(alert, catalog, cfg):
     if prefs.get("antiSpam", True):
         old, new = alert.get("old_pix"), alert.get("new_pix")
         pct = (old - new) / old * 100 if old and new else None
-        if alert.get("type") != "flash_sale" and not (pct is not None and pct >= 30):
+        if alert.get("type") != "flash_sale" and not (pct is not None and pct >= 15):
             return False
     if prefs.get("radar"):
         genres = cfg.get("genres") or []
@@ -142,6 +142,14 @@ def main():
     print("[resumo]", summary)
     catalog = store.catalog(db_path=DB)
     alerts = store.alerts(db_path=DB, limit=100)
+    titles = {g["id"]: g["title"] for g in catalog["games"]}
+    for a in alerts:
+        # Banco grava old_price/new_price sem title; app e filtro de push
+        # esperam old_pix/new_pix/title. Sem normalizar, o anti-spam
+        # bloqueava TODA queda de preco (pct sempre None).
+        a["old_pix"] = a.get("old_price")
+        a["new_pix"] = a.get("new_price")
+        a["title"] = titles.get(a.get("game_id")) or ""
     new_alerts = [a for a in alerts if a["id"] not in before]
     files = {
         "catalog.json": catalog,
@@ -158,6 +166,9 @@ def main():
         with open(os.path.join(OUT, name), "w", encoding="utf-8") as f:
             json.dump(payload, f, ensure_ascii=False)
     try:
+        if os.environ.get("PLAYFRAME_TEST_PUSH") == "1":
+            send_push([{"type": "price_drop", "title": "Playframe",
+                        "message": "Aviso teste: notificacoes ativadas e conferindo precos."}])
         cfg = _push_config()
         push_alerts = [a for a in new_alerts if _alert_allowed(a, catalog, cfg)]
         push_alerts += _target_alerts(catalog, cfg)
