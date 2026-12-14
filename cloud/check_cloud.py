@@ -101,7 +101,7 @@ def send_push(alerts):
     sa_raw = os.environ.get("FCM_SERVICE_ACCOUNT_JSON", "").strip()
     if not token or not sa_raw or not alerts:
         print(f"[push] sem token/conta de servico ou sem alerta novo ({len(alerts)} alertas)")
-        return
+        return False
     from google.auth.transport.requests import Request
     from google.oauth2 import service_account
 
@@ -131,6 +131,7 @@ def send_push(alerts):
         )
         with urllib.request.urlopen(req, timeout=30) as res:
             print("[push] FCM respondeu", res.status)
+    return True
 
 
 def main():
@@ -170,9 +171,21 @@ def main():
             send_push([{"type": "price_drop", "title": "Playframe",
                         "message": "Aviso teste: notificacoes ativadas e conferindo precos."}])
         cfg = _push_config()
-        push_alerts = [a for a in new_alerts if _alert_allowed(a, catalog, cfg)]
+        # Alertas recentes ainda nao empurrados (ex.: push falhou numa
+        # rodada) entram na proxima; marcados so apos envio com sucesso.
+        seen_path = "state/pushed_alerts.json"
+        try:
+            pushed = set(json.load(open(seen_path, encoding="utf-8")))
+        except Exception:
+            pushed = set()
+        recent = [a for a in alerts if str(a["id"]) not in pushed]
+        push_alerts = [a for a in recent if _alert_allowed(a, catalog, cfg)]
         push_alerts += _target_alerts(catalog, cfg)
-        send_push(push_alerts)
+        if send_push(push_alerts):
+            pushed |= {str(a["id"]) for a in push_alerts if a.get("id") is not None}
+            os.makedirs("state", exist_ok=True)
+            with open(seen_path, "w", encoding="utf-8") as f:
+                json.dump(sorted(pushed), f)
     except Exception as e:  # push falhar não derruba a conferência
         print("[push] erro:", e)
 
