@@ -227,6 +227,8 @@ def main():
     # Catalogo automatico: entra depois dos alertas de queda (nao gera
     # nenhum), mas antes do push, para o preco-alvo dele valer nesses jogos.
     try:
+        if os.environ.get("PLAYFRAME_AUTO") != "1":
+            raise RuntimeError("desligado: travou o app; religar quando o app aguentar")
         seed = store.load_seed()
         state = auto.update(seed["games"] + seed.get("releases", []),
                             os.path.join(os.path.dirname(DB), "auto.json"))
