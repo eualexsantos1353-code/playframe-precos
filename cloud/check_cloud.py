@@ -11,7 +11,7 @@ import sys
 import urllib.request
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
-from server import checker, store  # noqa: E402
+from server import auto, checker, store  # noqa: E402
 
 DB = os.environ.get("PLAYFRAME_DB", "state/playframe.db")
 OUT = os.environ.get("PLAYFRAME_OUT", ".")
@@ -222,20 +222,32 @@ def main():
         a["new_pix"] = a.get("new_price")
         a["title"] = titles.get(a.get("game_id")) or ""
     new_alerts = [a for a in alerts if a["id"] not in before]
+    history = {g["id"]: store.history(g["id"], db_path=DB) for g in catalog["games"]}
+    lowest = store.lowest(db_path=DB)
+    # Catalogo automatico: entra depois dos alertas de queda (nao gera
+    # nenhum), mas antes do push, para o preco-alvo dele valer nesses jogos.
+    try:
+        seed = store.load_seed()
+        state = auto.update(seed["games"] + seed.get("releases", []),
+                            os.path.join(os.path.dirname(DB), "auto.json"))
+        catalog["games"] = catalog["games"] + auto.catalog_games(state)
+        extra_history, extra_lowest = auto.history_and_lowest(state)
+        history.update(extra_history)
+        lowest.update(extra_lowest)
+        print("[auto] jogos no catalogo:", len(catalog["games"]))
+    except Exception as e:  # falha aqui nao derruba a conferencia principal
+        print("[auto] erro:", e)
     files = {
         "catalog.json": catalog,
         "alerts.json": {"alerts": alerts},
-        "lowest.json": {"lowest": store.lowest(db_path=DB)},
-        "history.json": {
-            g["id"]: store.history(g["id"], db_path=DB)
-            for g in catalog["games"]
-        },
+        "lowest.json": {"lowest": lowest},
+        "history.json": history,
         "status.json": {"summary": summary, "checked_at": catalog["checked_at"],
                         "new_alerts": len(new_alerts)},
     }
     for name, payload in files.items():
         with open(os.path.join(OUT, name), "w", encoding="utf-8") as f:
-            json.dump(payload, f, ensure_ascii=False)
+            json.dump(payload, f, ensure_ascii=False, separators=(",", ":"))
     try:
         cfg0 = _push_config()
         if os.environ.get("PLAYFRAME_TEST_RADAR") == "1":

@@ -29,7 +29,7 @@ concurrency:
 jobs:
   conferir:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -58,7 +58,7 @@ jobs:
         run: |
           git config user.name "Playframe verificador"
           git config user.email "actions@github.com"
-          git add catalog.json alerts.json lowest.json history.json status.json state/playframe.db state/target_hits.json state/pushed_alerts.json 2>/dev/null || git add catalog.json alerts.json lowest.json history.json status.json state/playframe.db
+          git add catalog.json alerts.json lowest.json history.json status.json state/playframe.db state/auto.json state/target_hits.json state/pushed_alerts.json 2>/dev/null || git add catalog.json alerts.json lowest.json history.json status.json state/playframe.db state/auto.json
           if git diff --cached --quiet; then
             echo "Nada mudou nesta conferência."
           else
