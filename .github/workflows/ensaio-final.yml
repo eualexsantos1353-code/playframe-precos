@@ -1,0 +1,21 @@
+name: Ensaio final (não publica)
+on:
+  push:
+    branches: [ensaio-final]
+permissions:
+  contents: read
+jobs:
+  ensaio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          pip install -q google-auth requests
+          mkdir -p /tmp/out/state && cp state/playframe.db /tmp/out/state/
+          PLAYFRAME_DB=/tmp/out/state/playframe.db PLAYFRAME_OUT=/tmp/out python3 cloud/check_cloud.py | grep -v "^\[ok\]" | tail -40
+          ls -l /tmp/out /tmp/out/state
+          python3 -c "import json;c=json.load(open('/tmp/out/catalog.json'));print('[ensaio] jogos',len(c['games']),'ps_plus',len(c['ps_plus']['games']))"
