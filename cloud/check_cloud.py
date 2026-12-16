@@ -6,6 +6,7 @@ Push FCM só com os secrets FCM_DEVICE_TOKEN + FCM_SERVICE_ACCOUNT_JSON;
 alvos/regras pessoais só via secret PLAYFRAME_PUSH_CONFIG_JSON."""
 import json
 import os
+import time
 import sys
 import urllib.request
 
@@ -116,6 +117,39 @@ def send_push(alerts):
     if not token or not sa_raw or not alerts:
         print(f"[push] sem token/conta de servico ou sem alerta novo ({len(alerts)} alertas)")
         return False
+    titles = {"price_drop": "💸 Caiu o preço", "flash_sale": "⚡ Promoção relâmpago",
+              "target_hit": "🎯 Preço-alvo atingido", "coupon": "🎟️ Cupom novo",
+              "radar": "Radar pra você"}
+    notes = [{"title": titles.get(a.get("type"), "Playframe"),
+              "body": f"{a.get('title') or ''} - {a.get('message') or ''}".strip(" -")}
+             for a in alerts[:5]]
+    queue = os.environ.get("PLAYFRAME_PUSH_QUEUE", "")
+    if not queue:
+        for note in notes:
+            _fcm_send(token, sa_raw, note)
+        return True
+    # Um aviso agora; o resto espera na fila, enviada depois de publicar os
+    # preços (python3 cloud/check_cloud.py --fila).
+    waiting = _read_queue(queue)
+    if not waiting and not os.path.exists(queue):
+        _fcm_send(token, sa_raw, notes.pop(0))
+    with open(queue, "w", encoding="utf-8") as f:
+        json.dump(waiting + notes, f, ensure_ascii=False)
+    return True
+
+
+SPACING_SECONDS = 600
+
+
+def _read_queue(path):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return []
+
+
+def _fcm_send(token, sa_raw, note):
     from google.auth.transport.requests import Request
     from google.oauth2 import service_account
 
@@ -123,30 +157,36 @@ def send_push(alerts):
     creds = service_account.Credentials.from_service_account_info(
         sa, scopes=["https://www.googleapis.com/auth/firebase.messaging"])
     creds.refresh(Request())
-    project = sa.get("project_id")
-    titles = {"price_drop": "Caiu o preco", "flash_sale": "Promocao relampago",
-              "target_hit": "Preco-alvo atingido", "coupon": "Cupom novo",
-              "radar": "Radar pra voce"}
-    for a in alerts[:5]:
-        payload = {"message": {
-            "token": token,
-            "notification": {
-                "title": titles.get(a.get("type"), "Playframe"),
-                "body": f"{a.get('title') or ''} - {a.get('message') or ''}".strip(" -"),
-            },
-            "android": {"priority": "high",
-                        "notification": {"channel_id": "precos", "sound": "default"}},
-        }}
-        req = urllib.request.Request(
-            f"https://fcm.googleapis.com/v1/projects/{project}/messages:send",
-            data=json.dumps(payload).encode(),
-            headers={"Content-Type": "application/json",
-                     "Authorization": f"Bearer {creds.token}"},
-            method="POST",
-        )
-        with urllib.request.urlopen(req, timeout=30) as res:
-            print("[push] FCM respondeu", res.status)
-    return True
+    payload = {"message": {
+        "token": token,
+        "notification": note,
+        "android": {"priority": "high",
+                    "notification": {"channel_id": "precos", "sound": "default"}},
+    }}
+    req = urllib.request.Request(
+        f"https://fcm.googleapis.com/v1/projects/{sa.get('project_id')}/messages:send",
+        data=json.dumps(payload).encode(),
+        headers={"Content-Type": "application/json",
+                 "Authorization": f"Bearer {creds.token}"},
+        method="POST",
+    )
+    with urllib.request.urlopen(req, timeout=30) as res:
+        print("[push] FCM respondeu", res.status)
+
+
+def send_queue():
+    """Envia o que ficou na fila, um a cada 10 minutos."""
+    token = os.environ.get("FCM_DEVICE_TOKEN", "").strip()
+    sa_raw = os.environ.get("FCM_SERVICE_ACCOUNT_JSON", "").strip()
+    notes = _read_queue(os.environ.get("PLAYFRAME_PUSH_QUEUE", ""))
+    if not token or not sa_raw:
+        return
+    for note in notes:
+        time.sleep(SPACING_SECONDS)
+        try:
+            _fcm_send(token, sa_raw, note)
+        except Exception as e:
+            print("[push] erro na fila:", e)
 
 
 def main():
@@ -215,4 +255,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    send_queue() if "--fila" in sys.argv else main()

@@ -29,7 +29,7 @@ concurrency:
 jobs:
   conferir:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -50,6 +50,7 @@ jobs:
           PLAYFRAME_TEST_PUSH: ${{ inputs.teste_push && '1' || '0' }}
           PLAYFRAME_TEST_RADAR: ${{ inputs.teste_radar && '1' || '0' }}
           PLAYFRAME_RADAR: "1"
+          PLAYFRAME_PUSH_QUEUE: ${{ runner.temp }}/fila-push.json
         run: |
           pip install -q google-auth requests
           python3 cloud/check_cloud.py
@@ -64,3 +65,9 @@ jobs:
             git commit -qm "Preços conferidos em $(date -u '+%d/%m/%Y %H:%M UTC')"
             git push
           fi
+      - name: Enviar os demais avisos, um a cada 10 minutos
+        env:
+          FCM_DEVICE_TOKEN: ${{ secrets.FCM_DEVICE_TOKEN }}
+          FCM_SERVICE_ACCOUNT_JSON: ${{ secrets.FCM_SERVICE_ACCOUNT_JSON }}
+          PLAYFRAME_PUSH_QUEUE: ${{ runner.temp }}/fila-push.json
+        run: python3 cloud/check_cloud.py --fila
