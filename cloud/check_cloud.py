@@ -39,8 +39,15 @@ def _push_config():
         return {}
 
 
+def _sold_out(catalog, game_id, store_id):
+    return any(o.get("store") == store_id and o.get("available") is False
+               for g in catalog["games"] if g["id"] == game_id for o in g["offers"])
+
+
 def _alert_allowed(alert, catalog, cfg):
     """Anti-spam, radar e 'ja tenho' tambem no push com app fechado."""
+    if _sold_out(catalog, alert.get("game_id"), alert.get("store")):
+        return False
     if alert.get("type") in ("coupon", "target_hit"):
         return True
     prefs = cfg.get("prefs") or {}
@@ -85,7 +92,8 @@ def _target_alerts(catalog, cfg, seen_path="state/target_hits.json"):
         target = t.get("target_pix")
         if not game or target is None:
             continue
-        offers = [o for o in game["offers"] if o.get("primary")]
+        offers = [o for o in game["offers"]
+                  if o.get("primary") and o.get("available") is not False]
         if not offers:
             continue
         best = min(offers, key=lambda o: o["primary"]["pix"])
@@ -197,6 +205,13 @@ def main():
     summary = checker.check_offers(db_path=DB)
     print("[resumo]", summary)
     catalog = store.catalog(db_path=DB)
+    # PS Plus do mes: editar server/ps_plus.json atualiza o app sem build.
+    try:
+        with open(os.path.join(os.path.dirname(__file__), "..", "server", "ps_plus.json"),
+                  encoding="utf-8") as f:
+            catalog["ps_plus"] = json.load(f)
+    except (OSError, ValueError) as e:
+        print("[ps_plus] sem lista:", e)
     alerts = store.alerts(db_path=DB, limit=100)
     titles = {g["id"]: g["title"] for g in catalog["games"]}
     for a in alerts:

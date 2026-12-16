@@ -1,0 +1,22 @@
+{
+  "checkedAt": "2026-12-13",
+  "claimUntil": "2027-01-04",
+  "source": "PlayStation Blog (anúncio de 25/11/2026)",
+  "games": [
+    {
+      "title": "Tony Hawk's Pro Skater 3+4",
+      "platform": "PS4 e PS5",
+      "note": "Edição Cross-Gen"
+    },
+    {
+      "title": "Dragon Ball Xenoverse 2",
+      "platform": "PS4 e PS5",
+      "note": "Luta/RPG"
+    },
+    {
+      "title": "Amnesia: The Bunker",
+      "platform": "Só PS4",
+      "note": "Terror em primeira pessoa"
+    }
+  ]
+}
